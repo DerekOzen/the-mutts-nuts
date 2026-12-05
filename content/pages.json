@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "pg-1",
+    "path": "/index",
+    "type": "page",
+    "title": "Dog Farm Stay in Degilbo QLD | The Mutts Nuts",
+    "seoTitle": "Dog Farm Stay in Degilbo QLD | The Mutts Nuts",
+    "seoDescription": "A dog farm stay on 160 acres at Degilbo QLD. Homestay boarding, 2 week Stay & Train and calm care for anxious dogs, with pick-up across the region.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-05T04:18:55.629Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-05T04:18:55.629Z",
+    "updatedBy": "derek"
+  }
+]
