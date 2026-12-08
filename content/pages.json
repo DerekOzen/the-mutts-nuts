@@ -145,10 +145,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T00:50:30.713Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:50:30.713Z",
+    "updatedAt": "2026-12-08T00:51:19.683Z",
     "updatedBy": "derek"
   },
   {
@@ -161,10 +161,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T00:50:30.713Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:50:30.713Z",
+    "updatedAt": "2026-12-08T00:51:19.683Z",
     "updatedBy": "derek"
   },
   {
@@ -177,10 +177,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T00:50:30.713Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:50:30.713Z",
+    "updatedAt": "2026-12-08T00:51:19.683Z",
     "updatedBy": "derek"
   },
   {
@@ -193,10 +193,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T00:50:30.713Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:50:30.713Z",
+    "updatedAt": "2026-12-08T00:51:19.683Z",
     "updatedBy": "derek"
   },
   {
@@ -226,10 +226,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T00:50:30.713Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:50:30.713Z",
+    "updatedAt": "2026-12-08T00:51:19.683Z",
     "updatedBy": "derek"
   },
   {
@@ -242,10 +242,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T00:50:30.713Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:50:30.713Z",
+    "updatedAt": "2026-12-08T00:51:19.683Z",
     "updatedBy": "derek"
   },
   {
@@ -258,10 +258,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T00:50:30.713Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:50:30.713Z",
+    "updatedAt": "2026-12-08T00:51:19.683Z",
     "updatedBy": "derek"
   }
 ]
