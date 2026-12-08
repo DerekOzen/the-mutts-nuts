@@ -82,7 +82,7 @@
   },
   {
     "id": "pg-6",
-    "path": "/index",
+    "path": "/",
     "type": "page",
     "title": "Dog Farm Stay in Degilbo QLD | The Mutts Nuts",
     "seoTitle": "Dog Farm Stay in Degilbo QLD | The Mutts Nuts",
@@ -90,11 +90,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T03:42:44.171Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T03:42:44.171Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T03:43:06.909Z",
+    "updatedBy": "derek",
+    "isHome": true
   },
   {
     "id": "pg-7",
