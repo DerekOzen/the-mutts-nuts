@@ -99,7 +99,7 @@
   },
   {
     "id": "pg-7",
-    "path": "/qld-dog-training-sunshine-coast",
+    "path": "/qld/dog-training-sunshine-coast",
     "type": "page",
     "title": "Dog Training Sunshine Coast | 2 Week Farm Stay & Train",
     "seoTitle": "Dog Training Sunshine Coast | 2 Week Farm Stay & Train",
@@ -110,8 +110,9 @@
     "status": "published",
     "createdAt": "2026-12-08T03:42:44.171Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T03:44:03.215Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T03:46:28.281Z",
+    "updatedBy": "derek",
+    "category": "Locations"
   },
   {
     "id": "pg-8",
