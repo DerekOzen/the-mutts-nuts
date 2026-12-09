@@ -99,7 +99,7 @@
   {
     "id": "pg-8",
     "path": "/service-dog-training",
-    "type": "page",
+    "type": "service",
     "title": "Dog Boarding and Training | 2 Week Stay & Train QLD",
     "seoTitle": "Dog Boarding and Training | 2 Week Stay & Train QLD",
     "seoDescription": "Dog boarding and training at our Degilbo farm. The 2 week Stay & Train is $2,500, balanced training, one dog at a time, with pick-up and drop-off included.",
@@ -109,7 +109,7 @@
     "status": "published",
     "createdAt": "2026-12-09T00:34:40.171Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T00:35:15.823Z",
+    "updatedAt": "2026-12-09T00:39:49.298Z",
     "updatedBy": "derek"
   },
   {
