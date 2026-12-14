@@ -34,7 +34,7 @@
   {
     "id": "pg-3",
     "path": "/board-and-train-vs-classes",
-    "type": "page",
+    "type": "service",
     "title": "Board and Train vs Weekly Dog Training Classes | The Mutts Nuts",
     "seoTitle": "Board and Train vs Weekly Dog Training Classes | The Mutts Nuts",
     "seoDescription": "Board-and-train or weekly classes? Compare how each works and which suits busy owners and anxious or rescue dogs in Queensland.",
@@ -44,13 +44,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:47:42.537Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-4",
     "path": "/book-appointment",
-    "type": "page",
+    "type": "service",
     "title": "Book a Stay or Session | The Mutts Nuts",
     "seoTitle": "Book a Stay or Session | The Mutts Nuts",
     "seoDescription": "Book boarding, Residential Stay & Train, a behaviour session or Bowen at The Mutts Nuts. Choose your dates and Julz will confirm the fit for your dog.",
@@ -60,7 +60,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:47:42.537Z",
     "updatedBy": "derek"
   },
   {
@@ -114,7 +114,7 @@
   {
     "id": "pg-8",
     "path": "/christmas-new-year-dog-boarding",
-    "type": "page",
+    "type": "service",
     "title": "Christmas and New Year Dog Boarding QLD | The Mutts Nuts",
     "seoTitle": "Christmas and New Year Dog Boarding QLD | The Mutts Nuts",
     "seoDescription": "Book farm stay dog boarding for Christmas and New Year at our 160 acre Degilbo farm. Dates fill early: send yours to secure a spot for your dog.",
@@ -124,7 +124,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:47:42.537Z",
     "updatedBy": "derek"
   },
   {
@@ -387,7 +387,7 @@
   {
     "id": "pg-25",
     "path": "/rates",
-    "type": "page",
+    "type": "service",
     "title": "Dog Boarding Prices and Stay & Train Rates | The Mutts Nuts",
     "seoTitle": "Dog Boarding Prices and Stay & Train Rates | The Mutts Nuts",
     "seoDescription": "Dog boarding from $66 a night, Residential Stay & Train at $2,500, Bowen at $40 and pick-up for $60 flat. Every rate on one page.",
@@ -397,7 +397,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:47:42.537Z",
     "updatedBy": "derek"
   },
   {
@@ -579,7 +579,7 @@
   {
     "id": "pg-37",
     "path": "/bowen-therapy-for-dogs",
-    "type": "page",
+    "type": "service",
     "title": "Bowen Therapy for Dogs | $40 Sessions, Degilbo QLD",
     "seoTitle": "Bowen Therapy for Dogs | $40 Sessions, Degilbo QLD",
     "seoDescription": "Canine Bowen therapy at The Mutts Nuts farm, $40 a session, on its own or with a boarding or Stay & Train stay. What a session involves and who it suits.",
@@ -589,13 +589,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:47:42.537Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-38",
     "path": "/dog-behaviour-training",
-    "type": "page",
+    "type": "service",
     "title": "Dog Behaviour Training for Anxious and Reactive Dogs",
     "seoTitle": "Dog Behaviour Training for Anxious and Reactive Dogs",
     "seoDescription": "Dog behaviour training for anxious, reactive and rescue dogs at our Degilbo farm. Balanced training sessions from $120, or the full Residential Stay & Train.",
@@ -605,7 +605,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:47:42.537Z",
     "updatedBy": "derek"
   },
   {
@@ -627,7 +627,7 @@
   {
     "id": "pg-40",
     "path": "/dog-training",
-    "type": "page",
+    "type": "service",
     "title": "Dog Boarding and Training | Residential Stay & Train QLD",
     "seoTitle": "Dog Boarding and Training | Residential Stay & Train QLD",
     "seoDescription": "Dog boarding and training at our Degilbo farm. Residential Stay & Train is $2,500, balanced training, one dog at a time, with pick-up and drop-off included.",
@@ -637,7 +637,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:47:42.537Z",
     "updatedBy": "derek"
   },
   {
