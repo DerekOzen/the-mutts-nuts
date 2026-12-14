@@ -19,5 +19,61 @@
     "code": 301,
     "at": "2026-12-14T10:51:01.010Z",
     "fromRaw": "/bowen-therapy-for-dogs"
+  },
+  {
+    "from": "/dog-boarding-bundaberg",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-14T10:51:43.609Z",
+    "fromRaw": "/dog-boarding-bundaberg"
+  },
+  {
+    "from": "/dog-boarding-gympie",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-14T10:51:43.609Z",
+    "fromRaw": "/dog-boarding-gympie"
+  },
+  {
+    "from": "/dog-boarding-hervey-bay",
+    "to": "/qld/dog-boarding-hervey-bay",
+    "code": 301,
+    "at": "2026-12-14T10:51:43.609Z",
+    "fromRaw": "/dog-boarding-hervey-bay"
+  },
+  {
+    "from": "/dog-training-bundaberg",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-14T10:51:43.609Z",
+    "fromRaw": "/dog-training-bundaberg"
+  },
+  {
+    "from": "/dog-training-gympie",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-14T10:51:43.609Z",
+    "fromRaw": "/dog-training-gympie"
+  },
+  {
+    "from": "/dog-training-hervey-bay",
+    "to": "/qld/dog-training-hervey-bay",
+    "code": 301,
+    "at": "2026-12-14T10:51:43.609Z",
+    "fromRaw": "/dog-training-hervey-bay"
+  },
+  {
+    "from": "/dog-training-noosa",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-14T10:51:43.609Z",
+    "fromRaw": "/dog-training-noosa"
+  },
+  {
+    "from": "/dog-training-sunshine-coast",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-14T10:51:43.609Z",
+    "fromRaw": "/dog-training-sunshine-coast"
   }
 ]

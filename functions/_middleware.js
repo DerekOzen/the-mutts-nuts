@@ -24,7 +24,7 @@
 //     Only page-like GET/HEAD requests are checked; /admin, /uploads and file-like paths never are.
 //     If the second lookup fails for any reason, the original response is returned unchanged.
 
-const REDIRECTS = {"/dog-behaviour-training/":"/service/dog-behaviour-training/","/dog-training/":"/service/dog-training/","/bowen-therapy-for-dogs/":"/service/bowen-therapy-for-dogs/"};
+const REDIRECTS = {"/dog-behaviour-training/":"/service/dog-behaviour-training/","/dog-training/":"/service/dog-training/","/bowen-therapy-for-dogs/":"/service/bowen-therapy-for-dogs/","/dog-boarding-bundaberg/":"/qld/dog-boarding-bundaberg/","/dog-boarding-gympie/":"/qld/dog-boarding-gympie/","/dog-boarding-hervey-bay/":"/qld/dog-boarding-hervey-bay/","/dog-training-bundaberg/":"/qld/dog-training-bundaberg/","/dog-training-gympie/":"/qld/dog-training-gympie/","/dog-training-hervey-bay/":"/qld/dog-training-hervey-bay/","/dog-training-noosa/":"/qld/dog-training-noosa/","/dog-training-sunshine-coast/":"/qld/dog-training-sunshine-coast/"};
 
 export async function onRequest(context) {
   const { request, next } = context;
