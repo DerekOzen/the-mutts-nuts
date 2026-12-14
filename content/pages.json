@@ -610,7 +610,7 @@
   },
   {
     "id": "pg-39",
-    "path": "/dog-boarding",
+    "path": "/service/dog-boarding",
     "type": "service",
     "title": "Dog Boarding on a 160 Acre QLD Farm | The Mutts Nuts",
     "seoTitle": "Dog Boarding on a 160 Acre QLD Farm | The Mutts Nuts",
@@ -621,7 +621,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:48:35.008Z",
+    "updatedAt": "2026-12-14T10:49:30.040Z",
     "updatedBy": "derek"
   },
   {
