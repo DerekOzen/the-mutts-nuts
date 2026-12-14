@@ -477,8 +477,9 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:20.198Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-14T10:52:18.360Z",
+    "updatedBy": "derek",
+    "noindex": true
   },
   {
     "id": "pg-31",
