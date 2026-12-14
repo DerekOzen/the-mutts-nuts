@@ -194,7 +194,7 @@
   {
     "id": "pg-13",
     "path": "/how-do-you-stop-a-dog-pulling-on-the-lead",
-    "type": "page",
+    "type": "post",
     "title": "How Do You Stop a Dog Pulling on the Lead? | The Mutts Nuts",
     "seoTitle": "How Do You Stop a Dog Pulling on the Lead? | The Mutts Nuts",
     "seoDescription": "Your dog pulls because pulling works. Learn the stop-and-reset method you can start on your next walk, and how to tell lead manners from reactivity.",
@@ -204,7 +204,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:18.314Z",
     "updatedBy": "derek"
   },
   {
@@ -371,7 +371,7 @@
   {
     "id": "pg-24",
     "path": "/professional-dog-training-vs-diy-youtube",
-    "type": "page",
+    "type": "post",
     "title": "Professional Dog Training vs DIY YouTube Lessons",
     "seoTitle": "Professional Dog Training vs DIY YouTube Lessons",
     "seoDescription": "Is YouTube enough to fix your dog's behaviour? How assessment, real-time feedback and safety set professional training apart, and when DIY still helps.",
@@ -381,7 +381,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:18.314Z",
     "updatedBy": "derek"
   },
   {
@@ -403,7 +403,7 @@
   {
     "id": "pg-26",
     "path": "/rescue-dog-decompression-newly-adopted-dog-adjust",
-    "type": "page",
+    "type": "post",
     "title": "Rescue Dog Decompression: A 14 Day Plan | The Mutts Nuts",
     "seoTitle": "Rescue Dog Decompression: A 14 Day Plan | The Mutts Nuts",
     "seoDescription": "Just adopted a rescue dog? A realistic two week decompression plan, early signs of stress, common new-owner mistakes and when to get help.",
@@ -413,13 +413,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:20.198Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:18.314Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-27",
     "path": "/signs-of-separation-anxiety-in-dogs",
-    "type": "page",
+    "type": "post",
     "title": "Signs of Separation Anxiety in Dogs: Causes and Help",
     "seoTitle": "Signs of Separation Anxiety in Dogs: Causes and Help",
     "seoDescription": "The signs of separation anxiety in dogs before you leave, while you are out and when you get home, what causes it, and what helps.",
@@ -429,13 +429,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:20.198Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:18.314Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-28",
     "path": "/signs-your-dog-needs-behaviour-training",
-    "type": "page",
+    "type": "post",
     "title": "7 Signs Your Dog Needs Behaviour Training | The Mutts Nuts",
     "seoTitle": "7 Signs Your Dog Needs Behaviour Training | The Mutts Nuts",
     "seoDescription": "Pulling, reactivity, anxiety, no recall? Here are 7 signs your dog needs professional behaviour training, and what actually helps.",
@@ -445,7 +445,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:20.198Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:18.314Z",
     "updatedBy": "derek"
   },
   {
@@ -483,7 +483,7 @@
   {
     "id": "pg-31",
     "path": "/what-a-break-from-routine-actually-does-for-your-dog",
-    "type": "page",
+    "type": "post",
     "title": "Do Dogs Need a Holiday? What a Break Does for Them",
     "seoTitle": "Do Dogs Need a Holiday? What a Break Does for Them",
     "seoDescription": "What a change of routine actually does for a dog, the signs your dog would benefit from a break, and what to look for when you choose where they stay.",
@@ -493,13 +493,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:20.198Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:18.314Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-32",
     "path": "/what-is-crate-training-for-dogs",
-    "type": "page",
+    "type": "post",
     "title": "What Is Crate Training for Dogs? An Honest Look",
     "seoTitle": "What Is Crate Training for Dogs? An Honest Look",
     "seoDescription": "What is crate training for dogs, what the RSPCA says about confinement, the case for and against it, and how to judge whether it suits your dog.",
@@ -509,13 +509,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:20.198Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:18.314Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-33",
     "path": "/what-should-you-expect-when-boarding-a-dog-for-a-week",
-    "type": "page",
+    "type": "post",
     "title": "Boarding a Dog for a Week: What to Expect and Prepare",
     "seoTitle": "Boarding a Dog for a Week: What to Expect and Prepare",
     "seoDescription": "Discover what to expect when boarding a dog for a week and learn how to prepare your furry mate for a calm, comfortable stay away from home.",
@@ -525,13 +525,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:20.198Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:18.314Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-34",
     "path": "/when-should-you-choose-stay-and-train-dog-training",
-    "type": "page",
+    "type": "post",
     "title": "Is Residential Training Right for Your Dog? A Checklist",
     "seoTitle": "Is Residential Training Right for Your Dog? A Checklist",
     "seoDescription": "The questions that tell you whether your dog would do better living with a trainer for a while than going to a weekly class. No sales pitch.",
@@ -541,13 +541,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:20.198Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:18.314Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-35",
     "path": "/why-dog-ignores-sit-commands-at-the-park",
-    "type": "page",
+    "type": "post",
     "title": "Dog Won't Sit at the Park? Fix Outdoor Obedience",
     "seoTitle": "Dog Won't Sit at the Park? Fix Outdoor Obedience",
     "seoDescription": "Your dog sits at home but goes deaf at the park. Why the environment changes everything, common handler mistakes and step by step fixes.",
@@ -557,13 +557,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:20.198Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:18.314Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-36",
     "path": "/why-farm-life-is-the-ultimate-confidence-builder-for-dogs",
-    "type": "page",
+    "type": "post",
     "title": "Why Farm Life Builds Confidence in Anxious Dogs | The Mutts Nuts",
     "seoTitle": "Why Farm Life Builds Confidence in Anxious Dogs | The Mutts Nuts",
     "seoDescription": "Why space, routine and calm farm days help nervous and anxious dogs build confidence, settle and learn, before any formal training begins.",
@@ -573,7 +573,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:20.198Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:18.314Z",
     "updatedBy": "derek"
   },
   {
