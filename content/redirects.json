@@ -12,5 +12,12 @@
     "code": 301,
     "at": "2026-12-14T10:50:36.925Z",
     "fromRaw": "/dog-training"
+  },
+  {
+    "from": "/bowen-therapy-for-dogs",
+    "to": "/service/bowen-therapy-for-dogs",
+    "code": 301,
+    "at": "2026-12-14T10:51:01.010Z",
+    "fromRaw": "/bowen-therapy-for-dogs"
   }
 ]
