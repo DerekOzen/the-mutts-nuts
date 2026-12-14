@@ -594,7 +594,7 @@
   },
   {
     "id": "pg-38",
-    "path": "/dog-behaviour-training",
+    "path": "/service/dog-behaviour-training",
     "type": "service",
     "title": "Dog Behaviour Training for Anxious and Reactive Dogs",
     "seoTitle": "Dog Behaviour Training for Anxious and Reactive Dogs",
@@ -605,7 +605,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:47:42.537Z",
+    "updatedAt": "2026-12-14T10:50:35.337Z",
     "updatedBy": "derek"
   },
   {
@@ -626,7 +626,7 @@
   },
   {
     "id": "pg-40",
-    "path": "/dog-training",
+    "path": "/service/dog-training",
     "type": "service",
     "title": "Dog Boarding and Training | Residential Stay & Train QLD",
     "seoTitle": "Dog Boarding and Training | Residential Stay & Train QLD",
@@ -637,7 +637,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:47:42.537Z",
+    "updatedAt": "2026-12-14T10:50:35.337Z",
     "updatedBy": "derek"
   },
   {
