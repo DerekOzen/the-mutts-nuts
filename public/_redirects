@@ -1,0 +1,7 @@
+# Managed by Nifty — Bulk Delete & Replace.
+# Generated from content/redirects.json. Edit through the dashboard, not by hand.
+
+/dog-behaviour-training  /service/dog-behaviour-training/  301
+/dog-behaviour-training/  /service/dog-behaviour-training/  301
+/dog-training  /service/dog-training/  301
+/dog-training/  /service/dog-training/  301

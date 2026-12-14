@@ -1,4 +1,4 @@
-// Nifty — redirect handler (Cloudflare Pages Function). v3
+// Nifty — redirect handler (Cloudflare Pages Function). v4
 // Managed by the dashboard — 301 Redirect Bulk Delete & Replace. Do not edit by hand.
 //
 // Jobs (all run ONLY after normal serving, and only when a request would otherwise 404 — real pages,
@@ -12,8 +12,19 @@
 //     trailing slash) old path; we send the visitor STRAIGHT to the final target in ONE 301 — no
 //     /old -> /old/ -> /target chain, whatever capitalisation or trailing slash they used.
 //  3) Otherwise, if only the slash/case differs from a real page, send them to its canonical form.
+//
+// v4 adds job 0, which runs first:
+//  0) Never show a page the current build no longer has. After a page is unpublished, deleted or
+//     moved, Cloudflare Pages can keep answering for its old URL from a stored copy for up to a week
+//     (a new build does not clear it, and neither does "Purge everything"). A stored copy carries an
+//     Age header; pages served from the current build do not. When a page response carries Age, the
+//     handler asks the asset server again under a one-off query string — which a stored copy cannot
+//     match — and uses THAT answer: the current page if it still exists, otherwise the normal "not
+//     found" path below (so an old URL with a redirect rule is redirected, and one without is a 404).
+//     Only page-like GET/HEAD requests are checked; /admin, /uploads and file-like paths never are.
+//     If the second lookup fails for any reason, the original response is returned unchanged.
 
-const REDIRECTS = {};
+const REDIRECTS = {"/dog-behaviour-training/":"/service/dog-behaviour-training/","/dog-training/":"/service/dog-training/"};
 
 export async function onRequest(context) {
   const { request, next } = context;
@@ -27,7 +38,34 @@ export async function onRequest(context) {
     });
   }
 
-  const res = await next();
+  let res = await next();
+
+  // 0) Is this a stored copy of a page the current build no longer has? (see the notes above)
+  if (res.status === 200 && res.headers.has("age") && (request.method === "GET" || request.method === "HEAD")) {
+    try {
+      const p0 = url.pathname;
+      const seg0 = p0.split("/").pop() || "";
+      const lower0 = p0.toLowerCase();
+      const pageLike = !/\.[a-z0-9]{1,8}$/i.test(seg0)
+        && lower0 !== "/admin" && lower0.indexOf("/admin/") !== 0
+        && lower0.indexOf("/uploads/") !== 0 && lower0.indexOf("/__") !== 0;
+      const ct0 = (res.headers.get("content-type") || "").toLowerCase();
+      const assets = context.env && context.env.ASSETS;
+      if (pageLike && ct0.indexOf("text/html") === 0 && assets && typeof assets.fetch === "function" && !url.searchParams.has("__nf")) {
+        const probe = new URL(url.toString());
+        probe.searchParams.set("__nf", String(Date.now()));
+        // A clean request: no If-None-Match / If-Modified-Since, so the answer is never a bare 304.
+        const h = new Headers();
+        const ae = request.headers.get("accept-encoding"); if (ae) h.set("accept-encoding", ae);
+        const ac = request.headers.get("accept"); if (ac) h.set("accept", ac);
+        const fresh = await assets.fetch(new Request(probe.toString(), { method: request.method, headers: h }));
+        const fct = (fresh.headers.get("content-type") || "").toLowerCase();
+        if (fresh.status === 404) res = fresh;                                           // gone from the build
+        else if (fresh.status === 200 && fct.indexOf("text/html") === 0) res = fresh;    // still there: serve the current copy
+        // anything else (a redirect to the slash form, an error…): leave the original response alone
+      }
+    } catch (e) { /* keep the original response */ }
+  }
   if (res.status !== 404) return res;
 
   const path = url.pathname;

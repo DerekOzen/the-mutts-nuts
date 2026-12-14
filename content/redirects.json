@@ -1,0 +1,16 @@
+[
+  {
+    "from": "/dog-behaviour-training",
+    "to": "/service/dog-behaviour-training",
+    "code": 301,
+    "at": "2026-12-14T10:50:36.925Z",
+    "fromRaw": "/dog-behaviour-training"
+  },
+  {
+    "from": "/dog-training",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-14T10:50:36.925Z",
+    "fromRaw": "/dog-training"
+  }
+]
