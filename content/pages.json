@@ -611,7 +611,7 @@
   {
     "id": "pg-39",
     "path": "/dog-boarding",
-    "type": "page",
+    "type": "service",
     "title": "Dog Boarding on a 160 Acre QLD Farm | The Mutts Nuts",
     "seoTitle": "Dog Boarding on a 160 Acre QLD Farm | The Mutts Nuts",
     "seoDescription": "Homestay dog boarding at Degilbo QLD from $66 a night. Dogs live in the farmhouse, with long stays, senior and anxious dogs welcome. Pick-up available.",
@@ -621,7 +621,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:48:35.008Z",
     "updatedBy": "derek"
   },
   {
