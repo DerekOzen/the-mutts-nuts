@@ -18,7 +18,7 @@
   {
     "id": "pg-2",
     "path": "/areas-we-serve",
-    "type": "page",
+    "type": "location",
     "title": "Areas We Serve | Pick-up Towns and Costs | The Mutts Nuts",
     "seoTitle": "Areas We Serve | Pick-up Towns and Costs | The Mutts Nuts",
     "seoDescription": "The towns The Mutts Nuts collects from, which service each one gets and what pick-up costs: Bundaberg, Hervey Bay, Gympie, the North Burnett and more.",
@@ -28,7 +28,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:45:51.409Z",
     "updatedBy": "derek"
   },
   {
@@ -643,7 +643,7 @@
   {
     "id": "pg-41",
     "path": "/dog-boarding-bundaberg",
-    "type": "page",
+    "type": "location",
     "title": "Dog Boarding Bundaberg | Farm Homestay with Pick-up",
     "seoTitle": "Dog Boarding Bundaberg | Farm Homestay with Pick-up",
     "seoDescription": "Dog boarding for Bargara, Innes Park and Bundaberg families on our Degilbo farm. Dogs live in the farmhouse, from $66 a night, with pick-up options.",
@@ -653,13 +653,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:45:51.409Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-42",
     "path": "/dog-boarding-gympie",
-    "type": "page",
+    "type": "location",
     "title": "Dog Boarding Gympie | Farm Stay for Gympie Region Dogs",
     "seoTitle": "Dog Boarding Gympie | Farm Stay for Gympie Region Dogs",
     "seoDescription": "Farm stay dog boarding for Southside and Victory Heights in Gympie. Homestay care at Degilbo from $66 a night, with pick-up available.",
@@ -669,13 +669,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:45:51.409Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-43",
     "path": "/dog-boarding-hervey-bay",
-    "type": "page",
+    "type": "location",
     "title": "Dog Boarding Hervey Bay | Farm Homestay, Fraser Coast",
     "seoTitle": "Dog Boarding Hervey Bay | Farm Homestay, Fraser Coast",
     "seoDescription": "Farm homestay dog boarding for Hervey Bay, from Point Vernon to River Heads. Dogs live in the farmhouse at Degilbo, from $66 a night, with pick-up.",
@@ -685,13 +685,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:45:51.409Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-44",
     "path": "/dog-training-bundaberg",
-    "type": "page",
+    "type": "location",
     "title": "Dog Training Bundaberg | Stay & Train on a Farm Nearby",
     "seoTitle": "Dog Training Bundaberg | Stay & Train on a Farm Nearby",
     "seoDescription": "Dog training for Bargara, Innes Park and Bundaberg dogs through Residential Stay & Train on our Degilbo farm. Balanced training, one dog at a time, with Bundaberg pick-up included.",
@@ -701,13 +701,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:45:51.409Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-45",
     "path": "/dog-training-gympie",
-    "type": "page",
+    "type": "location",
     "title": "Dog Training Gympie | Stay & Train for Southside Dogs",
     "seoTitle": "Dog Training Gympie | Stay & Train for Southside Dogs",
     "seoDescription": "Dog training for Southside and Victory Heights dogs in Gympie: a balanced Residential Stay & Train on our farm, plus behaviour sessions and free pick-up.",
@@ -717,13 +717,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:45:51.409Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-46",
     "path": "/dog-training-hervey-bay",
-    "type": "page",
+    "type": "location",
     "title": "Dog Training Hervey Bay | Farm Stay & Train, The Mutts Nuts",
     "seoTitle": "Dog Training Hervey Bay | Farm Stay & Train, The Mutts Nuts",
     "seoDescription": "Dog training for Hervey Bay dogs: a balanced Residential Stay & Train on our Degilbo farm, with help for anxious and reactive dogs and pick-up options.",
@@ -733,13 +733,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:45:51.409Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-47",
     "path": "/dog-training-noosa",
-    "type": "page",
+    "type": "location",
     "title": "Dog Training Noosa | Residential Stay & Train, The Mutts Nuts",
     "seoTitle": "Dog Training Noosa | Residential Stay & Train, The Mutts Nuts",
     "seoDescription": "Residential Stay & Train for Noosa, Noosaville, Tewantin and hinterland dogs on our Degilbo farm, balanced and one dog at a time, with pick-up included.",
@@ -749,13 +749,13 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:45:51.409Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-48",
     "path": "/dog-training-sunshine-coast",
-    "type": "page",
+    "type": "location",
     "title": "Dog Training Sunshine Coast | Residential Stay & Train",
     "seoTitle": "Dog Training Sunshine Coast | Residential Stay & Train",
     "seoDescription": "Residential Stay & Train for Sunshine Coast dogs on our farm at Degilbo, a scenic drive north. Not weekly classes: residential, balanced training.",
@@ -765,7 +765,7 @@
     "status": "published",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:44:33.440Z",
+    "updatedAt": "2026-12-14T10:45:51.409Z",
     "updatedBy": "derek"
   }
 ]
