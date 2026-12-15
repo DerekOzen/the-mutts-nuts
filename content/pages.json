@@ -41,11 +41,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:47:42.537Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T00:57:58.958Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-9",
