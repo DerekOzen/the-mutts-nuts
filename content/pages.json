@@ -863,7 +863,7 @@
   },
   {
     "id": "pg-60",
-    "path": "/how-much-does-dog-training-cost-2",
+    "path": "/how-much-does-dog-training-cost",
     "type": "page",
     "title": "How Much Does Dog Training Cost in Queensland? | The Mutts Nuts",
     "seoTitle": "How Much Does Dog Training Cost in Queensland? | The Mutts Nuts",
@@ -871,10 +871,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
+    "updatedAt": "2026-12-15T01:03:53.762Z",
     "updatedBy": "derek"
   },
   {
