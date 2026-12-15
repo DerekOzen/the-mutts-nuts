@@ -1056,7 +1056,7 @@
   },
   {
     "id": "pg-71",
-    "path": "/what-a-break-from-routine-actually-does-for-your-dog-2",
+    "path": "/what-a-break-from-routine-actually-does-for-your-dog",
     "type": "page",
     "title": "Do Dogs Need a Holiday? What a Break Does for Them",
     "seoTitle": "Do Dogs Need a Holiday? What a Break Does for Them",
@@ -1064,10 +1064,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
+    "updatedAt": "2026-12-15T01:14:28.339Z",
     "updatedBy": "derek"
   },
   {
