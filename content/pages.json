@@ -1090,7 +1090,7 @@
   },
   {
     "id": "pg-73",
-    "path": "/what-should-you-expect-when-boarding-a-dog-for-a-week-2",
+    "path": "/what-should-you-expect-when-boarding-a-dog-for-a-week",
     "type": "page",
     "title": "Boarding a Dog for a Week: What to Expect and Prepare",
     "seoTitle": "Boarding a Dog for a Week: What to Expect and Prepare",
@@ -1098,11 +1098,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T01:15:26.922Z",
+    "updatedBy": "derek",
+    "category": "Blog"
   },
   {
     "id": "pg-74",
