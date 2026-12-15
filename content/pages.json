@@ -827,7 +827,7 @@
   },
   {
     "id": "pg-58",
-    "path": "/how-long-can-you-leave-a-dog-alone-2",
+    "path": "/how-long-can-you-leave-a-dog-alone",
     "type": "page",
     "title": "How Long Can You Leave a Dog Alone? | The Mutts Nuts",
     "seoTitle": "How Long Can You Leave a Dog Alone? | The Mutts Nuts",
@@ -835,10 +835,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
+    "updatedAt": "2026-12-15T01:01:40.687Z",
     "updatedBy": "derek"
   },
   {
