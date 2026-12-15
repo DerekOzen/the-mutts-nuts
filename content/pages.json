@@ -838,8 +838,9 @@
     "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T01:01:40.687Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T01:01:52.611Z",
+    "updatedBy": "derek",
+    "category": "Blog"
   },
   {
     "id": "pg-59",
