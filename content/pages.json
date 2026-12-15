@@ -898,7 +898,7 @@
   },
   {
     "id": "pg-62",
-    "path": "/how-to-help-an-anxious-dog-calming-techniques-2",
+    "path": "/how-to-help-an-anxious-dog-calming-techniques",
     "type": "page",
     "title": "How to Calm an Anxious Dog: Techniques That Work",
     "seoTitle": "How to Calm an Anxious Dog: Techniques That Work",
@@ -906,11 +906,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T01:05:34.838Z",
+    "updatedBy": "derek",
+    "category": "Blog"
   },
   {
     "id": "pg-63",
