@@ -845,7 +845,7 @@
   },
   {
     "id": "pg-59",
-    "path": "/how-much-does-dog-boarding-cost-2",
+    "path": "/how-much-does-dog-boarding-cost",
     "type": "page",
     "title": "How Much Does Dog Boarding Cost in Queensland? | Guide",
     "seoTitle": "How Much Does Dog Boarding Cost in Queensland? | Guide",
@@ -853,11 +853,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T01:02:24.581Z",
+    "updatedBy": "derek",
+    "category": "Blog"
   },
   {
     "id": "pg-60",
