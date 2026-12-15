@@ -82,5 +82,5577 @@
     "code": 301,
     "at": "2026-12-15T01:31:02.759Z",
     "fromRaw": "/dog-boarding"
+  },
+  {
+    "from": "/qld/dog-boarding-brisbane",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-brisbane"
+  },
+  {
+    "from": "/qld/dog-training-brisbane",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-brisbane"
+  },
+  {
+    "from": "/page-generator-pro/dog-boarding-brisbane",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/page-generator-pro/dog-boarding-brisbane"
+  },
+  {
+    "from": "/page-generator-pro/dog-training-qldkeywordscity",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/page-generator-pro/dog-training-qldkeywordscity"
+  },
+  {
+    "from": "/qld/dog-boarding-abbotsford",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-abbotsford"
+  },
+  {
+    "from": "/qld/dog-boarding-abercorn",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-abercorn"
+  },
+  {
+    "from": "/qld/dog-boarding-abington",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-abington"
+  },
+  {
+    "from": "/qld/dog-boarding-alexandra-headland",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-alexandra-headland"
+  },
+  {
+    "from": "/qld/dog-boarding-alloway",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-alloway"
+  },
+  {
+    "from": "/qld/dog-boarding-amamoor",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-amamoor"
+  },
+  {
+    "from": "/qld/dog-boarding-amamoor-creek",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-amamoor-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-anderleigh",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-anderleigh"
+  },
+  {
+    "from": "/qld/dog-boarding-apple-tree-creek",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-apple-tree-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-araluen",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-araluen"
+  },
+  {
+    "from": "/qld/dog-boarding-aranbanga",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-aranbanga"
+  },
+  {
+    "from": "/qld/dog-boarding-aroona",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-aroona"
+  },
+  {
+    "from": "/qld/dog-boarding-ashfield",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-ashfield"
+  },
+  {
+    "from": "/qld/dog-boarding-avenell-heights",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-avenell-heights"
+  },
+  {
+    "from": "/qld/dog-boarding-avoca",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-avoca"
+  },
+  {
+    "from": "/qld/dog-boarding-avondale",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-avondale"
+  },
+  {
+    "from": "/qld/dog-boarding-bald-knob",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bald-knob"
+  },
+  {
+    "from": "/qld/dog-boarding-balmoral-ridge",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-balmoral-ridge"
+  },
+  {
+    "from": "/qld/dog-boarding-ban-ban",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-ban-ban"
+  },
+  {
+    "from": "/qld/dog-boarding-ban-ban-springs",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-ban-ban-springs"
+  },
+  {
+    "from": "/qld/dog-boarding-bancroft",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bancroft"
+  },
+  {
+    "from": "/qld/dog-boarding-banks-pocket",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-banks-pocket"
+  },
+  {
+    "from": "/qld/dog-boarding-barambah",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-barambah"
+  },
+  {
+    "from": "/qld/dog-boarding-bargara",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bargara"
+  },
+  {
+    "from": "/qld/dog-boarding-barlyne",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-barlyne"
+  },
+  {
+    "from": "/qld/dog-boarding-battery-hill",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-battery-hill"
+  },
+  {
+    "from": "/qld/dog-boarding-beenaam-valley",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-beenaam-valley"
+  },
+  {
+    "from": "/qld/dog-boarding-beerburrum",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-beerburrum"
+  },
+  {
+    "from": "/qld/dog-boarding-beeron",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-beeron"
+  },
+  {
+    "from": "/qld/dog-boarding-beerwah",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-beerwah"
+  },
+  {
+    "from": "/qld/dog-boarding-bella-creek",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bella-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-belli-park",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-belli-park"
+  },
+  {
+    "from": "/qld/dog-boarding-bells-bridge",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bells-bridge"
+  },
+  {
+    "from": "/qld/dog-boarding-bells-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bells-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-biggenden",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-biggenden"
+  },
+  {
+    "from": "/qld/dog-boarding-binjour",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-binjour"
+  },
+  {
+    "from": "/qld/dog-boarding-birtinya",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-birtinya"
+  },
+  {
+    "from": "/qld/dog-boarding-black-snake",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-black-snake"
+  },
+  {
+    "from": "/qld/dog-boarding-blairmore",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-blairmore"
+  },
+  {
+    "from": "/qld/dog-boarding-bli-bli",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bli-bli"
+  },
+  {
+    "from": "/qld/dog-boarding-bokarina",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bokarina"
+  },
+  {
+    "from": "/qld/dog-boarding-bollier",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bollier"
+  },
+  {
+    "from": "/qld/dog-boarding-bon-accord",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bon-accord"
+  },
+  {
+    "from": "/qld/dog-boarding-boolboonda",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-boolboonda"
+  },
+  {
+    "from": "/qld/dog-boarding-boonara",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-boonara"
+  },
+  {
+    "from": "/qld/dog-boarding-booroobin",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-booroobin"
+  },
+  {
+    "from": "/qld/dog-boarding-booubyjan",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-booubyjan"
+  },
+  {
+    "from": "/qld/dog-boarding-booyal",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-booyal"
+  },
+  {
+    "from": "/qld/dog-boarding-boynewood",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-boynewood"
+  },
+  {
+    "from": "/qld/dog-boarding-branch-creek",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-branch-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-branyan",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-branyan"
+  },
+  {
+    "from": "/qld/dog-boarding-bridges",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bridges"
+  },
+  {
+    "from": "/qld/dog-boarding-brooloo",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-brooloo"
+  },
+  {
+    "from": "/qld/dog-boarding-brovinia",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-brovinia"
+  },
+  {
+    "from": "/qld/dog-boarding-bucca",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bucca"
+  },
+  {
+    "from": "/qld/dog-boarding-buddina",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-buddina"
+  },
+  {
+    "from": "/qld/dog-boarding-buderim",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-buderim"
+  },
+  {
+    "from": "/qld/dog-boarding-bukali",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bukali"
+  },
+  {
+    "from": "/qld/dog-boarding-bullyard",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bullyard"
+  },
+  {
+    "from": "/qld/dog-boarding-bungadoo",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-bungadoo"
+  },
+  {
+    "from": "/qld/dog-boarding-burnett-heads",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-burnett-heads"
+  },
+  {
+    "from": "/qld/dog-boarding-burnside",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-burnside"
+  },
+  {
+    "from": "/qld/dog-boarding-buxton",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-buxton"
+  },
+  {
+    "from": "/qld/dog-boarding-byrnestown",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-byrnestown"
+  },
+  {
+    "from": "/qld/dog-boarding-calavos",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-calavos"
+  },
+  {
+    "from": "/qld/dog-boarding-calico-creek",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-calico-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-cambroon",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cambroon"
+  },
+  {
+    "from": "/qld/dog-boarding-campbell-creek",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-campbell-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-cania",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cania"
+  },
+  {
+    "from": "/qld/dog-boarding-canina",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-canina"
+  },
+  {
+    "from": "/qld/dog-boarding-cannindah",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cannindah"
+  },
+  {
+    "from": "/qld/dog-boarding-carters-ridge",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-carters-ridge"
+  },
+  {
+    "from": "/qld/dog-boarding-cattle-creek",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cattle-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-cedar-pocket",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cedar-pocket"
+  },
+  {
+    "from": "/qld/dog-boarding-ceratodus",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-ceratodus"
+  },
+  {
+    "from": "/qld/dog-boarding-chatsworth",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-chatsworth"
+  },
+  {
+    "from": "/qld/dog-boarding-cheltenham",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cheltenham"
+  },
+  {
+    "from": "/qld/dog-boarding-chevallum",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-chevallum"
+  },
+  {
+    "from": "/qld/dog-boarding-childers",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-childers"
+  },
+  {
+    "from": "/qld/dog-boarding-cinnabar",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cinnabar"
+  },
+  {
+    "from": "/qld/dog-boarding-coalstoun-lakes",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coalstoun-lakes"
+  },
+  {
+    "from": "/qld/dog-boarding-coes-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coes-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-coles-creek",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coles-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-conondale",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-conondale"
+  },
+  {
+    "from": "/qld/dog-boarding-coochin-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coochin-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-coolabine",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coolabine"
+  },
+  {
+    "from": "/qld/dog-boarding-cooloola",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cooloola"
+  },
+  {
+    "from": "/qld/dog-boarding-cooloolabin",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cooloolabin"
+  },
+  {
+    "from": "/qld/dog-boarding-cooloola-cove",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cooloola-cove"
+  },
+  {
+    "from": "/qld/dog-boarding-coolum-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coolum-beach"
+  },
+  {
+    "from": "/qld/dog-boarding-coominglah",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coominglah"
+  },
+  {
+    "from": "/qld/dog-boarding-coominglah-forest",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coominglah-forest"
+  },
+  {
+    "from": "/qld/dog-boarding-coonambula",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coonambula"
+  },
+  {
+    "from": "/qld/dog-boarding-coonarr",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coonarr"
+  },
+  {
+    "from": "/qld/dog-boarding-coondoo",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coondoo"
+  },
+  {
+    "from": "/qld/dog-boarding-coral-cove",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coral-cove"
+  },
+  {
+    "from": "/qld/dog-boarding-cordalba",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cordalba"
+  },
+  {
+    "from": "/qld/dog-boarding-corella",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-corella"
+  },
+  {
+    "from": "/qld/dog-boarding-coringa",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-coringa"
+  },
+  {
+    "from": "/qld/dog-boarding-crohamhurst",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-crohamhurst"
+  },
+  {
+    "from": "/qld/dog-boarding-curra",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-curra"
+  },
+  {
+    "from": "/qld/dog-boarding-curramore",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-curramore"
+  },
+  {
+    "from": "/qld/dog-boarding-currimundi",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-currimundi"
+  },
+  {
+    "from": "/qld/dog-boarding-cynthia",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-cynthia"
+  },
+  {
+    "from": "/qld/dog-boarding-dagun",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-dagun"
+  },
+  {
+    "from": "/qld/dog-boarding-dalga",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-dalga"
+  },
+  {
+    "from": "/qld/dog-boarding-dallarnil",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-dallarnil"
+  },
+  {
+    "from": "/qld/dog-boarding-dalysford",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-dalysford"
+  },
+  {
+    "from": "/qld/dog-boarding-damascus",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-damascus"
+  },
+  {
+    "from": "/qld/dog-boarding-deep-creek",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-deep-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-degilbo",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-degilbo"
+  },
+  {
+    "from": "/qld/dog-boarding-delan",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-delan"
+  },
+  {
+    "from": "/qld/dog-boarding-derri-derra",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-derri-derra"
+  },
+  {
+    "from": "/qld/dog-boarding-diamond-valley",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-diamond-valley"
+  },
+  {
+    "from": "/qld/dog-boarding-dicky-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-dicky-beach"
+  },
+  {
+    "from": "/qld/dog-boarding-didcot",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-didcot"
+  },
+  {
+    "from": "/qld/dog-boarding-diddillibah",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-diddillibah"
+  },
+  {
+    "from": "/qld/dog-boarding-dirnbir",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-dirnbir"
+  },
+  {
+    "from": "/qld/dog-boarding-doolbi",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-doolbi"
+  },
+  {
+    "from": "/qld/dog-boarding-doonan",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-doonan"
+  },
+  {
+    "from": "/qld/dog-boarding-doughboy",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-doughboy"
+  },
+  {
+    "from": "/qld/dog-boarding-downsfield",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-downsfield"
+  },
+  {
+    "from": "/qld/dog-boarding-drinan",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-drinan"
+  },
+  {
+    "from": "/qld/dog-boarding-duingal",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-duingal"
+  },
+  {
+    "from": "/qld/dog-boarding-dulong",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-dulong"
+  },
+  {
+    "from": "/qld/dog-boarding-dundarrah",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-dundarrah"
+  },
+  {
+    "from": "/qld/dog-boarding-dykehead",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-dykehead"
+  },
+  {
+    "from": "/qld/dog-boarding-eerwah-vale",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-eerwah-vale"
+  },
+  {
+    "from": "/qld/dog-boarding-eidsvold",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-eidsvold"
+  },
+  {
+    "from": "/qld/dog-boarding-elaman-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-elaman-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-electra",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-electra"
+  },
+  {
+    "from": "/qld/dog-boarding-elgin-vale",
+    "to": "/areas-we-serve",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-elgin-vale"
+  },
+  {
+    "from": "/qld/dog-boarding-elliott",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-elliott"
+  },
+  {
+    "from": "/qld/dog-boarding-elliott-heads",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-elliott-heads"
+  },
+  {
+    "from": "/qld/dog-boarding-eudlo",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-eudlo"
+  },
+  {
+    "from": "/qld/dog-boarding-eumundi",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-eumundi"
+  },
+  {
+    "from": "/qld/dog-boarding-eureka",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-eureka"
+  },
+  {
+    "from": "/qld/dog-boarding-fairymead",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-fairymead"
+  },
+  {
+    "from": "/qld/dog-boarding-farnsfield",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-farnsfield"
+  },
+  {
+    "from": "/qld/dog-boarding-fishermans-pocket",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-fishermans-pocket"
+  },
+  {
+    "from": "/qld/dog-boarding-flaxton",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-flaxton"
+  },
+  {
+    "from": "/qld/dog-boarding-forest-glen",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-forest-glen"
+  },
+  {
+    "from": "/qld/dog-boarding-gaeta",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-gaeta"
+  },
+  {
+    "from": "/qld/dog-boarding-gayndah",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-gayndah"
+  },
+  {
+    "from": "/qld/dog-boarding-gheerulla",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-gheerulla"
+  },
+  {
+    "from": "/qld/dog-boarding-gilldora",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-gilldora"
+  },
+  {
+    "from": "/qld/dog-boarding-gin-gin",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-gin-gin"
+  },
+  {
+    "from": "/qld/dog-boarding-ginoondan",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-ginoondan"
+  },
+  {
+    "from": "/qld/dog-boarding-givelda",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-givelda"
+  },
+  {
+    "from": "/qld/dog-boarding-glanmire",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-glanmire"
+  },
+  {
+    "from": "/qld/dog-boarding-glass-house-mountains",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-glass-house-mountains"
+  },
+  {
+    "from": "/qld/dog-boarding-glastonbury",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-glastonbury"
+  },
+  {
+    "from": "/qld/dog-boarding-glen-echo",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-glen-echo"
+  },
+  {
+    "from": "/qld/dog-boarding-glenleigh",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-glenleigh"
+  },
+  {
+    "from": "/qld/dog-boarding-glenrae",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-glenrae"
+  },
+  {
+    "from": "/qld/dog-boarding-glenview",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-glenview"
+  },
+  {
+    "from": "/qld/dog-boarding-golden-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-golden-beach"
+  },
+  {
+    "from": "/qld/dog-boarding-golden-fleece",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-golden-fleece"
+  },
+  {
+    "from": "/qld/dog-boarding-gooburrum",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-gooburrum"
+  },
+  {
+    "from": "/qld/dog-boarding-good-night",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-good-night"
+  },
+  {
+    "from": "/qld/dog-boarding-goodwood",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-goodwood"
+  },
+  {
+    "from": "/qld/dog-boarding-goomboorian",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-goomboorian"
+  },
+  {
+    "from": "/qld/dog-boarding-gooroolba",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-gooroolba"
+  },
+  {
+    "from": "/qld/dog-boarding-greens-creek",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-greens-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-gregory-river",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-gregory-river"
+  },
+  {
+    "from": "/qld/dog-boarding-grosvenor",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-grosvenor"
+  },
+  {
+    "from": "/qld/dog-boarding-gunalda",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-gunalda"
+  },
+  {
+    "from": "/qld/dog-boarding-gurgeena",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-gurgeena"
+  },
+  {
+    "from": "/qld/dog-boarding-harrami",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-harrami"
+  },
+  {
+    "from": "/qld/dog-boarding-harriet",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-harriet"
+  },
+  {
+    "from": "/qld/dog-boarding-hawkwood",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-hawkwood"
+  },
+  {
+    "from": "/qld/dog-boarding-highworth",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-highworth"
+  },
+  {
+    "from": "/qld/dog-boarding-horse-camp",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-horse-camp"
+  },
+  {
+    "from": "/qld/dog-boarding-horton",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-horton"
+  },
+  {
+    "from": "/qld/dog-boarding-humphery",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-humphery"
+  },
+  {
+    "from": "/qld/dog-boarding-hunchy",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-hunchy"
+  },
+  {
+    "from": "/qld/dog-boarding-ideraway",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-ideraway"
+  },
+  {
+    "from": "/qld/dog-boarding-ilkley",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-ilkley"
+  },
+  {
+    "from": "/qld/dog-boarding-image-flat",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-image-flat"
+  },
+  {
+    "from": "/qld/dog-boarding-imbil",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-imbil"
+  },
+  {
+    "from": "/qld/dog-boarding-innes-park",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-innes-park"
+  },
+  {
+    "from": "/qld/dog-boarding-inskip",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-inskip"
+  },
+  {
+    "from": "/qld/dog-boarding-isis",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-isis"
+  },
+  {
+    "from": "/qld/dog-boarding-isis-river",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-isis-river"
+  },
+  {
+    "from": "/qld/dog-boarding-jones-hill",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-jones-hill"
+  },
+  {
+    "from": "/qld/dog-boarding-kalkie",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kalkie"
+  },
+  {
+    "from": "/qld/dog-boarding-kalpowar",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kalpowar"
+  },
+  {
+    "from": "/qld/dog-boarding-kandanga",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kandanga"
+  },
+  {
+    "from": "/qld/dog-boarding-kandanga-creek",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kandanga-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-kapaldo",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kapaldo"
+  },
+  {
+    "from": "/qld/dog-boarding-kenilworth",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kenilworth"
+  },
+  {
+    "from": "/qld/dog-boarding-kensington",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kensington"
+  },
+  {
+    "from": "/qld/dog-boarding-kepnock",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kepnock"
+  },
+  {
+    "from": "/qld/dog-boarding-kiamba",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kiamba"
+  },
+  {
+    "from": "/qld/dog-boarding-kia-ora",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kia-ora"
+  },
+  {
+    "from": "/qld/dog-boarding-kidaman-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kidaman-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-kiels-mountain",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kiels-mountain"
+  },
+  {
+    "from": "/qld/dog-boarding-kinbombi",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kinbombi"
+  },
+  {
+    "from": "/qld/dog-boarding-kings-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kings-beach"
+  },
+  {
+    "from": "/qld/dog-boarding-kinkuna",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kinkuna"
+  },
+  {
+    "from": "/qld/dog-boarding-kolonga",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kolonga"
+  },
+  {
+    "from": "/qld/dog-boarding-kulangoor",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kulangoor"
+  },
+  {
+    "from": "/qld/dog-boarding-kullogum",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kullogum"
+  },
+  {
+    "from": "/qld/dog-boarding-kuluin",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kuluin"
+  },
+  {
+    "from": "/qld/dog-boarding-kunda-park",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kunda-park"
+  },
+  {
+    "from": "/qld/dog-boarding-kureelpa",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kureelpa"
+  },
+  {
+    "from": "/qld/dog-boarding-kybong",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-kybong"
+  },
+  {
+    "from": "/qld/dog-boarding-lagoon-pocket",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-lagoon-pocket"
+  },
+  {
+    "from": "/qld/dog-boarding-lake-borumba",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-lake-borumba"
+  },
+  {
+    "from": "/qld/dog-boarding-lake-monduran",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-lake-monduran"
+  },
+  {
+    "from": "/qld/dog-boarding-lakeside",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-lakeside"
+  },
+  {
+    "from": "/qld/dog-boarding-landers-shoot",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-landers-shoot"
+  },
+  {
+    "from": "/qld/dog-boarding-landsborough",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-landsborough"
+  },
+  {
+    "from": "/qld/dog-boarding-langshaw",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-langshaw"
+  },
+  {
+    "from": "/qld/dog-boarding-little-mountain",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-little-mountain"
+  },
+  {
+    "from": "/qld/dog-boarding-long-flat",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-long-flat"
+  },
+  {
+    "from": "/qld/dog-boarding-lower-wonga",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-lower-wonga"
+  },
+  {
+    "from": "/qld/dog-boarding-maleny",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-maleny"
+  },
+  {
+    "from": "/qld/dog-boarding-malmoe",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-malmoe"
+  },
+  {
+    "from": "/qld/dog-boarding-manumbar",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-manumbar"
+  },
+  {
+    "from": "/qld/dog-boarding-manyung",
+    "to": "/areas-we-serve",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-manyung"
+  },
+  {
+    "from": "/qld/dog-boarding-mapleton",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mapleton"
+  },
+  {
+    "from": "/qld/dog-boarding-marcoola",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-marcoola"
+  },
+  {
+    "from": "/qld/dog-boarding-maroochydore",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-maroochydore"
+  },
+  {
+    "from": "/qld/dog-boarding-maroochy-river",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-maroochy-river"
+  },
+  {
+    "from": "/qld/dog-boarding-maroondan",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-maroondan"
+  },
+  {
+    "from": "/qld/dog-boarding-marys-creek",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-marys-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-mcilwraith",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mcilwraith"
+  },
+  {
+    "from": "/qld/dog-boarding-mcintosh-creek",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mcintosh-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-meadowvale",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-meadowvale"
+  },
+  {
+    "from": "/qld/dog-boarding-melawondi",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-melawondi"
+  },
+  {
+    "from": "/qld/dog-boarding-meridan-plains",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-meridan-plains"
+  },
+  {
+    "from": "/qld/dog-boarding-miara",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-miara"
+  },
+  {
+    "from": "/qld/dog-boarding-millbank",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-millbank"
+  },
+  {
+    "from": "/qld/dog-boarding-mingo",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mingo"
+  },
+  {
+    "from": "/qld/dog-boarding-minyama",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-minyama"
+  },
+  {
+    "from": "/qld/dog-boarding-miva",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-miva"
+  },
+  {
+    "from": "/qld/dog-boarding-moffat-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-moffat-beach"
+  },
+  {
+    "from": "/qld/dog-boarding-molangul",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-molangul"
+  },
+  {
+    "from": "/qld/dog-boarding-monal",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-monal"
+  },
+  {
+    "from": "/qld/dog-boarding-monduran",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-monduran"
+  },
+  {
+    "from": "/qld/dog-boarding-monkland",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-monkland"
+  },
+  {
+    "from": "/qld/dog-boarding-monogorilby",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-monogorilby"
+  },
+  {
+    "from": "/qld/dog-boarding-mon-repos",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mon-repos"
+  },
+  {
+    "from": "/qld/dog-boarding-mons",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mons"
+  },
+  {
+    "from": "/qld/dog-boarding-montville",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-montville"
+  },
+  {
+    "from": "/qld/dog-boarding-moolboolaman",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-moolboolaman"
+  },
+  {
+    "from": "/qld/dog-boarding-mooloo",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mooloo"
+  },
+  {
+    "from": "/qld/dog-boarding-mooloolaba",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mooloolaba"
+  },
+  {
+    "from": "/qld/dog-boarding-mooloolah-valley",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mooloolah-valley"
+  },
+  {
+    "from": "/qld/dog-boarding-moonford",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-moonford"
+  },
+  {
+    "from": "/qld/dog-boarding-moore-park-beach",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-moore-park-beach"
+  },
+  {
+    "from": "/qld/dog-boarding-moorland",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-moorland"
+  },
+  {
+    "from": "/qld/dog-boarding-morganville",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-morganville"
+  },
+  {
+    "from": "/qld/dog-boarding-mothar-mountain",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mothar-mountain"
+  },
+  {
+    "from": "/qld/dog-boarding-mountain-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mountain-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-mount-coolum",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mount-coolum"
+  },
+  {
+    "from": "/qld/dog-boarding-mount-debateable",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mount-debateable"
+  },
+  {
+    "from": "/qld/dog-boarding-mount-lawless",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mount-lawless"
+  },
+  {
+    "from": "/qld/dog-boarding-mount-mellum",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mount-mellum"
+  },
+  {
+    "from": "/qld/dog-boarding-mount-steadman",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mount-steadman"
+  },
+  {
+    "from": "/qld/dog-boarding-moy-pocket",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-moy-pocket"
+  },
+  {
+    "from": "/qld/dog-boarding-mudjimba",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mudjimba"
+  },
+  {
+    "from": "/qld/dog-boarding-mudlo",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mudlo"
+  },
+  {
+    "from": "/qld/dog-boarding-mulgildie",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mulgildie"
+  },
+  {
+    "from": "/qld/dog-boarding-mullett-creek",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mullett-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-mundowran",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mundowran"
+  },
+  {
+    "from": "/qld/dog-boarding-mundubbera",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mundubbera"
+  },
+  {
+    "from": "/qld/dog-boarding-mungungo",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mungungo"
+  },
+  {
+    "from": "/qld/dog-boarding-mungy",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-mungy"
+  },
+  {
+    "from": "/qld/dog-boarding-nahrunda",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-nahrunda"
+  },
+  {
+    "from": "/qld/dog-boarding-nambour",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-nambour"
+  },
+  {
+    "from": "/qld/dog-boarding-nearum",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-nearum"
+  },
+  {
+    "from": "/qld/dog-boarding-neerdie",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-neerdie"
+  },
+  {
+    "from": "/qld/dog-boarding-neusa-vale",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-neusa-vale"
+  },
+  {
+    "from": "/qld/dog-boarding-new-moonta",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-new-moonta"
+  },
+  {
+    "from": "/qld/dog-boarding-ninderry",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-ninderry"
+  },
+  {
+    "from": "/qld/dog-boarding-north-arm",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-north-arm"
+  },
+  {
+    "from": "/qld/dog-boarding-north-gregory",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-north-gregory"
+  },
+  {
+    "from": "/qld/dog-boarding-norville",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-norville"
+  },
+  {
+    "from": "/qld/dog-boarding-oakview",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-oakview"
+  },
+  {
+    "from": "/qld/dog-boarding-oakwood",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-oakwood"
+  },
+  {
+    "from": "/qld/dog-boarding-obil-bil",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-obil-bil"
+  },
+  {
+    "from": "/qld/dog-boarding-obi-obi",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-obi-obi"
+  },
+  {
+    "from": "/qld/dog-boarding-old-cooranga",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-old-cooranga"
+  },
+  {
+    "from": "/qld/dog-boarding-pacific-paradise",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-pacific-paradise"
+  },
+  {
+    "from": "/qld/dog-boarding-palmview",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-palmview"
+  },
+  {
+    "from": "/qld/dog-boarding-palmwoods",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-palmwoods"
+  },
+  {
+    "from": "/qld/dog-boarding-parklands",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-parklands"
+  },
+  {
+    "from": "/qld/dog-boarding-parrearra",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-parrearra"
+  },
+  {
+    "from": "/qld/dog-boarding-peachester",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-peachester"
+  },
+  {
+    "from": "/qld/dog-boarding-pelican-waters",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-pelican-waters"
+  },
+  {
+    "from": "/qld/dog-boarding-penwhaupell",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-penwhaupell"
+  },
+  {
+    "from": "/qld/dog-boarding-peregian-springs",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-peregian-springs"
+  },
+  {
+    "from": "/qld/dog-boarding-perwillowen",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-perwillowen"
+  },
+  {
+    "from": "/qld/dog-boarding-philpott",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-philpott"
+  },
+  {
+    "from": "/qld/dog-boarding-pie-creek",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-pie-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-pile-gully",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-pile-gully"
+  },
+  {
+    "from": "/qld/dog-boarding-pine-creek",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-pine-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-point-arkwright",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-point-arkwright"
+  },
+  {
+    "from": "/qld/dog-boarding-promisedland",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-promisedland"
+  },
+  {
+    "from": "/qld/dog-boarding-qunaba",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-qunaba"
+  },
+  {
+    "from": "/qld/dog-boarding-rawbelle",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-rawbelle"
+  },
+  {
+    "from": "/qld/dog-boarding-redhill-farms",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-redhill-farms"
+  },
+  {
+    "from": "/qld/dog-boarding-redridge",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-redridge"
+  },
+  {
+    "from": "/qld/dog-boarding-reesville",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-reesville"
+  },
+  {
+    "from": "/qld/dog-boarding-reids-creek",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-reids-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-riverleigh",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-riverleigh"
+  },
+  {
+    "from": "/qld/dog-boarding-rosemount",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-rosemount"
+  },
+  {
+    "from": "/qld/dog-boarding-ross-creek",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-ross-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-rubyanna",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-rubyanna"
+  },
+  {
+    "from": "/qld/dog-boarding-scotchy-pocket",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-scotchy-pocket"
+  },
+  {
+    "from": "/qld/dog-boarding-scrubby-creek",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-scrubby-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-selene",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-selene"
+  },
+  {
+    "from": "/qld/dog-boarding-sexton",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-sexton"
+  },
+  {
+    "from": "/qld/dog-boarding-sharon",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-sharon"
+  },
+  {
+    "from": "/qld/dog-boarding-shelly-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-shelly-beach"
+  },
+  {
+    "from": "/qld/dog-boarding-sippy-downs",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-sippy-downs"
+  },
+  {
+    "from": "/qld/dog-boarding-skyring-reserve",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-skyring-reserve"
+  },
+  {
+    "from": "/qld/dog-boarding-south-bingera",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-south-bingera"
+  },
+  {
+    "from": "/qld/dog-boarding-south-kolan",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-south-kolan"
+  },
+  {
+    "from": "/qld/dog-boarding-southside",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-southside"
+  },
+  {
+    "from": "/qld/dog-boarding-splinter-creek",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-splinter-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-st-agnes",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-st-agnes"
+  },
+  {
+    "from": "/qld/dog-boarding-st-kilda",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-st-kilda"
+  },
+  {
+    "from": "/qld/dog-boarding-stockhaven",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-stockhaven"
+  },
+  {
+    "from": "/qld/dog-boarding-svensson-heights",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-svensson-heights"
+  },
+  {
+    "from": "/qld/dog-boarding-takilberan",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-takilberan"
+  },
+  {
+    "from": "/qld/dog-boarding-tamaree",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-tamaree"
+  },
+  {
+    "from": "/qld/dog-boarding-tanawha",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-tanawha"
+  },
+  {
+    "from": "/qld/dog-boarding-tandur",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-tandur"
+  },
+  {
+    "from": "/qld/dog-boarding-tansey",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-tansey"
+  },
+  {
+    "from": "/qld/dog-boarding-tellebang",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-tellebang"
+  },
+  {
+    "from": "/qld/dog-boarding-thabeban",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-thabeban"
+  },
+  {
+    "from": "/qld/dog-boarding-the-dawn",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-the-dawn"
+  },
+  {
+    "from": "/qld/dog-boarding-theebine",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-theebine"
+  },
+  {
+    "from": "/qld/dog-boarding-the-limits",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-the-limits"
+  },
+  {
+    "from": "/qld/dog-boarding-the-palms",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-the-palms"
+  },
+  {
+    "from": "/qld/dog-boarding-three-moon",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-three-moon"
+  },
+  {
+    "from": "/qld/dog-boarding-tin-can-bay",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-tin-can-bay"
+  },
+  {
+    "from": "/qld/dog-boarding-tirroan",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-tirroan"
+  },
+  {
+    "from": "/qld/dog-boarding-toolara-forest",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-toolara-forest"
+  },
+  {
+    "from": "/qld/dog-boarding-toondahra",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-toondahra"
+  },
+  {
+    "from": "/qld/dog-boarding-towen-mountain",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-towen-mountain"
+  },
+  {
+    "from": "/qld/dog-boarding-traveston",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-traveston"
+  },
+  {
+    "from": "/qld/dog-boarding-tuchekoi",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-tuchekoi"
+  },
+  {
+    "from": "/qld/dog-boarding-twin-waters",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-twin-waters"
+  },
+  {
+    "from": "/qld/dog-boarding-two-mile",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-two-mile"
+  },
+  {
+    "from": "/qld/dog-boarding-upper-glastonbury",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-upper-glastonbury"
+  },
+  {
+    "from": "/qld/dog-boarding-upper-kandanga",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-upper-kandanga"
+  },
+  {
+    "from": "/qld/dog-boarding-valdora",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-valdora"
+  },
+  {
+    "from": "/qld/dog-boarding-ventnor",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-ventnor"
+  },
+  {
+    "from": "/qld/dog-boarding-verrierdale",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-verrierdale"
+  },
+  {
+    "from": "/qld/dog-boarding-veteran",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-veteran"
+  },
+  {
+    "from": "/qld/dog-boarding-victory-heights",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-victory-heights"
+  },
+  {
+    "from": "/qld/dog-boarding-wahoon",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wahoon"
+  },
+  {
+    "from": "/qld/dog-boarding-walkervale",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-walkervale"
+  },
+  {
+    "from": "/qld/dog-boarding-wallaville",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wallaville"
+  },
+  {
+    "from": "/qld/dog-boarding-wallu",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wallu"
+  },
+  {
+    "from": "/qld/dog-boarding-warana",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-warana"
+  },
+  {
+    "from": "/qld/dog-boarding-watalgan",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-watalgan"
+  },
+  {
+    "from": "/qld/dog-boarding-wateranga",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wateranga"
+  },
+  {
+    "from": "/qld/dog-boarding-waterloo",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-waterloo"
+  },
+  {
+    "from": "/qld/dog-boarding-welcome-creek",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-welcome-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-wetheron",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wetheron"
+  },
+  {
+    "from": "/qld/dog-boarding-weyba-downs",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-weyba-downs"
+  },
+  {
+    "from": "/qld/dog-boarding-widgee",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-widgee"
+  },
+  {
+    "from": "/qld/dog-boarding-wilsons-pocket",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wilsons-pocket"
+  },
+  {
+    "from": "/qld/dog-boarding-wilson-valley",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wilson-valley"
+  },
+  {
+    "from": "/qld/dog-boarding-windermere",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-windermere"
+  },
+  {
+    "from": "/qld/dog-boarding-winfield",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-winfield"
+  },
+  {
+    "from": "/qld/dog-boarding-witta",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-witta"
+  },
+  {
+    "from": "/qld/dog-boarding-wolvi",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wolvi"
+  },
+  {
+    "from": "/qld/dog-boarding-wonbah",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wonbah"
+  },
+  {
+    "from": "/qld/dog-boarding-wonbah-forest",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wonbah-forest"
+  },
+  {
+    "from": "/qld/dog-boarding-woodgate",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-woodgate"
+  },
+  {
+    "from": "/qld/dog-boarding-woodmillar",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-woodmillar"
+  },
+  {
+    "from": "/qld/dog-boarding-woolooga",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-woolooga"
+  },
+  {
+    "from": "/qld/dog-boarding-woombye",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-woombye"
+  },
+  {
+    "from": "/qld/dog-boarding-woondum",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-woondum"
+  },
+  {
+    "from": "/qld/dog-boarding-woongarra",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-woongarra"
+  },
+  {
+    "from": "/qld/dog-boarding-wootha",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wootha"
+  },
+  {
+    "from": "/qld/dog-boarding-woowoonga",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-woowoonga"
+  },
+  {
+    "from": "/qld/dog-boarding-wrattens-forest",
+    "to": "/qld/dog-boarding-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wrattens-forest"
+  },
+  {
+    "from": "/qld/dog-boarding-wurtulla",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wurtulla"
+  },
+  {
+    "from": "/qld/dog-boarding-wuruma-dam",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-wuruma-dam"
+  },
+  {
+    "from": "/qld/dog-boarding-yandaran",
+    "to": "/qld/dog-boarding-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-yandaran"
+  },
+  {
+    "from": "/qld/dog-boarding-yandina",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-yandina"
+  },
+  {
+    "from": "/qld/dog-boarding-yandina-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-yandina-creek"
+  },
+  {
+    "from": "/qld/dog-boarding-yaroomba",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-yaroomba"
+  },
+  {
+    "from": "/qld/dog-boarding-yarrol",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-yarrol"
+  },
+  {
+    "from": "/qld/dog-boarding-yenda",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-boarding-yenda"
+  },
+  {
+    "from": "/qld/dog-training-abbotsford",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-abbotsford"
+  },
+  {
+    "from": "/qld/dog-training-abercorn",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-abercorn"
+  },
+  {
+    "from": "/qld/dog-training-abington",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-abington"
+  },
+  {
+    "from": "/qld/dog-training-alexandra-headland",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-alexandra-headland"
+  },
+  {
+    "from": "/qld/dog-training-alloway",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-alloway"
+  },
+  {
+    "from": "/qld/dog-training-amamoor",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-amamoor"
+  },
+  {
+    "from": "/qld/dog-training-amamoor-creek",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-amamoor-creek"
+  },
+  {
+    "from": "/qld/dog-training-anderleigh",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-anderleigh"
+  },
+  {
+    "from": "/qld/dog-training-apple-tree-creek",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-apple-tree-creek"
+  },
+  {
+    "from": "/qld/dog-training-araluen",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-araluen"
+  },
+  {
+    "from": "/qld/dog-training-aranbanga",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-aranbanga"
+  },
+  {
+    "from": "/qld/dog-training-aroona",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-aroona"
+  },
+  {
+    "from": "/qld/dog-training-ashfield",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-ashfield"
+  },
+  {
+    "from": "/qld/dog-training-avenell-heights",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-avenell-heights"
+  },
+  {
+    "from": "/qld/dog-training-avoca",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-avoca"
+  },
+  {
+    "from": "/qld/dog-training-avondale",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-avondale"
+  },
+  {
+    "from": "/qld/dog-training-bald-knob",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bald-knob"
+  },
+  {
+    "from": "/qld/dog-training-balmoral-ridge",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-balmoral-ridge"
+  },
+  {
+    "from": "/qld/dog-training-ban-ban",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-ban-ban"
+  },
+  {
+    "from": "/qld/dog-training-ban-ban-springs",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-ban-ban-springs"
+  },
+  {
+    "from": "/qld/dog-training-bancroft",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bancroft"
+  },
+  {
+    "from": "/qld/dog-training-banks-pocket",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-banks-pocket"
+  },
+  {
+    "from": "/qld/dog-training-barambah",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-barambah"
+  },
+  {
+    "from": "/qld/dog-training-bargara",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bargara"
+  },
+  {
+    "from": "/qld/dog-training-barlyne",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-barlyne"
+  },
+  {
+    "from": "/qld/dog-training-battery-hill",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-battery-hill"
+  },
+  {
+    "from": "/qld/dog-training-beenaam-valley",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-beenaam-valley"
+  },
+  {
+    "from": "/qld/dog-training-beerburrum",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-beerburrum"
+  },
+  {
+    "from": "/qld/dog-training-beeron",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-beeron"
+  },
+  {
+    "from": "/qld/dog-training-beerwah",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-beerwah"
+  },
+  {
+    "from": "/qld/dog-training-bella-creek",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bella-creek"
+  },
+  {
+    "from": "/qld/dog-training-belli-park",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-belli-park"
+  },
+  {
+    "from": "/qld/dog-training-bells-bridge",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bells-bridge"
+  },
+  {
+    "from": "/qld/dog-training-bells-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bells-creek"
+  },
+  {
+    "from": "/qld/dog-training-biggenden",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-biggenden"
+  },
+  {
+    "from": "/qld/dog-training-binjour",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-binjour"
+  },
+  {
+    "from": "/qld/dog-training-birtinya",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-birtinya"
+  },
+  {
+    "from": "/qld/dog-training-black-snake",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-black-snake"
+  },
+  {
+    "from": "/qld/dog-training-blairmore",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-blairmore"
+  },
+  {
+    "from": "/qld/dog-training-bli-bli",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bli-bli"
+  },
+  {
+    "from": "/qld/dog-training-bokarina",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bokarina"
+  },
+  {
+    "from": "/qld/dog-training-bollier",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bollier"
+  },
+  {
+    "from": "/qld/dog-training-bon-accord",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bon-accord"
+  },
+  {
+    "from": "/qld/dog-training-boolboonda",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-boolboonda"
+  },
+  {
+    "from": "/qld/dog-training-boonara",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-boonara"
+  },
+  {
+    "from": "/qld/dog-training-booroobin",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-booroobin"
+  },
+  {
+    "from": "/qld/dog-training-booubyjan",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-booubyjan"
+  },
+  {
+    "from": "/qld/dog-training-booyal",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-booyal"
+  },
+  {
+    "from": "/qld/dog-training-boynewood",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-boynewood"
+  },
+  {
+    "from": "/qld/dog-training-branch-creek",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-branch-creek"
+  },
+  {
+    "from": "/qld/dog-training-branyan",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-branyan"
+  },
+  {
+    "from": "/qld/dog-training-bridges",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bridges"
+  },
+  {
+    "from": "/qld/dog-training-brooloo",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-brooloo"
+  },
+  {
+    "from": "/qld/dog-training-brovinia",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-brovinia"
+  },
+  {
+    "from": "/qld/dog-training-bucca",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bucca"
+  },
+  {
+    "from": "/qld/dog-training-buddina",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-buddina"
+  },
+  {
+    "from": "/qld/dog-training-buderim",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-buderim"
+  },
+  {
+    "from": "/qld/dog-training-bukali",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bukali"
+  },
+  {
+    "from": "/qld/dog-training-bullyard",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bullyard"
+  },
+  {
+    "from": "/qld/dog-training-bungadoo",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-bungadoo"
+  },
+  {
+    "from": "/qld/dog-training-burnett-heads",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-burnett-heads"
+  },
+  {
+    "from": "/qld/dog-training-burnside",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-burnside"
+  },
+  {
+    "from": "/qld/dog-training-buxton",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-buxton"
+  },
+  {
+    "from": "/qld/dog-training-byrnestown",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-byrnestown"
+  },
+  {
+    "from": "/qld/dog-training-calavos",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-calavos"
+  },
+  {
+    "from": "/qld/dog-training-calico-creek",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-calico-creek"
+  },
+  {
+    "from": "/qld/dog-training-cambroon",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cambroon"
+  },
+  {
+    "from": "/qld/dog-training-campbell-creek",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-campbell-creek"
+  },
+  {
+    "from": "/qld/dog-training-cania",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cania"
+  },
+  {
+    "from": "/qld/dog-training-canina",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-canina"
+  },
+  {
+    "from": "/qld/dog-training-cannindah",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cannindah"
+  },
+  {
+    "from": "/qld/dog-training-carters-ridge",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-carters-ridge"
+  },
+  {
+    "from": "/qld/dog-training-cattle-creek",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cattle-creek"
+  },
+  {
+    "from": "/qld/dog-training-cedar-pocket",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cedar-pocket"
+  },
+  {
+    "from": "/qld/dog-training-ceratodus",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-ceratodus"
+  },
+  {
+    "from": "/qld/dog-training-chatsworth",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-chatsworth"
+  },
+  {
+    "from": "/qld/dog-training-cheltenham",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cheltenham"
+  },
+  {
+    "from": "/qld/dog-training-chevallum",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-chevallum"
+  },
+  {
+    "from": "/qld/dog-training-childers",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-childers"
+  },
+  {
+    "from": "/qld/dog-training-cinnabar",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cinnabar"
+  },
+  {
+    "from": "/qld/dog-training-coalstoun-lakes",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coalstoun-lakes"
+  },
+  {
+    "from": "/qld/dog-training-coes-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coes-creek"
+  },
+  {
+    "from": "/qld/dog-training-coles-creek",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coles-creek"
+  },
+  {
+    "from": "/qld/dog-training-conondale",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-conondale"
+  },
+  {
+    "from": "/qld/dog-training-coochin-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coochin-creek"
+  },
+  {
+    "from": "/qld/dog-training-coolabine",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coolabine"
+  },
+  {
+    "from": "/qld/dog-training-cooloola",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cooloola"
+  },
+  {
+    "from": "/qld/dog-training-cooloolabin",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cooloolabin"
+  },
+  {
+    "from": "/qld/dog-training-cooloola-cove",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cooloola-cove"
+  },
+  {
+    "from": "/qld/dog-training-coolum-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coolum-beach"
+  },
+  {
+    "from": "/qld/dog-training-coominglah",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coominglah"
+  },
+  {
+    "from": "/qld/dog-training-coominglah-forest",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coominglah-forest"
+  },
+  {
+    "from": "/qld/dog-training-coonambula",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coonambula"
+  },
+  {
+    "from": "/qld/dog-training-coonarr",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coonarr"
+  },
+  {
+    "from": "/qld/dog-training-coondoo",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coondoo"
+  },
+  {
+    "from": "/qld/dog-training-coral-cove",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coral-cove"
+  },
+  {
+    "from": "/qld/dog-training-cordalba",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cordalba"
+  },
+  {
+    "from": "/qld/dog-training-corella",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-corella"
+  },
+  {
+    "from": "/qld/dog-training-coringa",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-coringa"
+  },
+  {
+    "from": "/qld/dog-training-crohamhurst",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-crohamhurst"
+  },
+  {
+    "from": "/qld/dog-training-curra",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-curra"
+  },
+  {
+    "from": "/qld/dog-training-curramore",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-curramore"
+  },
+  {
+    "from": "/qld/dog-training-currimundi",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-currimundi"
+  },
+  {
+    "from": "/qld/dog-training-cynthia",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-cynthia"
+  },
+  {
+    "from": "/qld/dog-training-dagun",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-dagun"
+  },
+  {
+    "from": "/qld/dog-training-dalga",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-dalga"
+  },
+  {
+    "from": "/qld/dog-training-dallarnil",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-dallarnil"
+  },
+  {
+    "from": "/qld/dog-training-dalysford",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-dalysford"
+  },
+  {
+    "from": "/qld/dog-training-damascus",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-damascus"
+  },
+  {
+    "from": "/qld/dog-training-deep-creek",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-deep-creek"
+  },
+  {
+    "from": "/qld/dog-training-degilbo",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-degilbo"
+  },
+  {
+    "from": "/qld/dog-training-delan",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-delan"
+  },
+  {
+    "from": "/qld/dog-training-derri-derra",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-derri-derra"
+  },
+  {
+    "from": "/qld/dog-training-diamond-valley",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-diamond-valley"
+  },
+  {
+    "from": "/qld/dog-training-dicky-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-dicky-beach"
+  },
+  {
+    "from": "/qld/dog-training-didcot",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-didcot"
+  },
+  {
+    "from": "/qld/dog-training-diddillibah",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-diddillibah"
+  },
+  {
+    "from": "/qld/dog-training-dirnbir",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-dirnbir"
+  },
+  {
+    "from": "/qld/dog-training-doolbi",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-doolbi"
+  },
+  {
+    "from": "/qld/dog-training-doonan",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-doonan"
+  },
+  {
+    "from": "/qld/dog-training-doughboy",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-doughboy"
+  },
+  {
+    "from": "/qld/dog-training-downsfield",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-downsfield"
+  },
+  {
+    "from": "/qld/dog-training-drinan",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-drinan"
+  },
+  {
+    "from": "/qld/dog-training-duingal",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-duingal"
+  },
+  {
+    "from": "/qld/dog-training-dulong",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-dulong"
+  },
+  {
+    "from": "/qld/dog-training-dundarrah",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-dundarrah"
+  },
+  {
+    "from": "/qld/dog-training-dykehead",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-dykehead"
+  },
+  {
+    "from": "/qld/dog-training-eerwah-vale",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-eerwah-vale"
+  },
+  {
+    "from": "/qld/dog-training-eidsvold",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-eidsvold"
+  },
+  {
+    "from": "/qld/dog-training-elaman-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-elaman-creek"
+  },
+  {
+    "from": "/qld/dog-training-electra",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-electra"
+  },
+  {
+    "from": "/qld/dog-training-elgin-vale",
+    "to": "/areas-we-serve",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-elgin-vale"
+  },
+  {
+    "from": "/qld/dog-training-elliott",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-elliott"
+  },
+  {
+    "from": "/qld/dog-training-elliott-heads",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-elliott-heads"
+  },
+  {
+    "from": "/qld/dog-training-eudlo",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-eudlo"
+  },
+  {
+    "from": "/qld/dog-training-eumundi",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-eumundi"
+  },
+  {
+    "from": "/qld/dog-training-eureka",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-eureka"
+  },
+  {
+    "from": "/qld/dog-training-fairymead",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-fairymead"
+  },
+  {
+    "from": "/qld/dog-training-farnsfield",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-farnsfield"
+  },
+  {
+    "from": "/qld/dog-training-fishermans-pocket",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-fishermans-pocket"
+  },
+  {
+    "from": "/qld/dog-training-flaxton",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-flaxton"
+  },
+  {
+    "from": "/qld/dog-training-forest-glen",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-forest-glen"
+  },
+  {
+    "from": "/qld/dog-training-gaeta",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-gaeta"
+  },
+  {
+    "from": "/qld/dog-training-gayndah",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-gayndah"
+  },
+  {
+    "from": "/qld/dog-training-gheerulla",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-gheerulla"
+  },
+  {
+    "from": "/qld/dog-training-gilldora",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-gilldora"
+  },
+  {
+    "from": "/qld/dog-training-gin-gin",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-gin-gin"
+  },
+  {
+    "from": "/qld/dog-training-ginoondan",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-ginoondan"
+  },
+  {
+    "from": "/qld/dog-training-givelda",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-givelda"
+  },
+  {
+    "from": "/qld/dog-training-glanmire",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-glanmire"
+  },
+  {
+    "from": "/qld/dog-training-glass-house-mountains",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-glass-house-mountains"
+  },
+  {
+    "from": "/qld/dog-training-glastonbury",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-glastonbury"
+  },
+  {
+    "from": "/qld/dog-training-glen-echo",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-glen-echo"
+  },
+  {
+    "from": "/qld/dog-training-glenleigh",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-glenleigh"
+  },
+  {
+    "from": "/qld/dog-training-glenrae",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-glenrae"
+  },
+  {
+    "from": "/qld/dog-training-glenview",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-glenview"
+  },
+  {
+    "from": "/qld/dog-training-golden-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-golden-beach"
+  },
+  {
+    "from": "/qld/dog-training-golden-fleece",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-golden-fleece"
+  },
+  {
+    "from": "/qld/dog-training-gooburrum",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-gooburrum"
+  },
+  {
+    "from": "/qld/dog-training-good-night",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-good-night"
+  },
+  {
+    "from": "/qld/dog-training-goodwood",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-goodwood"
+  },
+  {
+    "from": "/qld/dog-training-goomboorian",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-goomboorian"
+  },
+  {
+    "from": "/qld/dog-training-goomeribong",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-goomeribong"
+  },
+  {
+    "from": "/qld/dog-training-gooroolba",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-gooroolba"
+  },
+  {
+    "from": "/qld/dog-training-greens-creek",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-greens-creek"
+  },
+  {
+    "from": "/qld/dog-training-gregory-river",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-gregory-river"
+  },
+  {
+    "from": "/qld/dog-training-grosvenor",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-grosvenor"
+  },
+  {
+    "from": "/qld/dog-training-gunalda",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-gunalda"
+  },
+  {
+    "from": "/qld/dog-training-gurgeena",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-gurgeena"
+  },
+  {
+    "from": "/qld/dog-training-harrami",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-harrami"
+  },
+  {
+    "from": "/qld/dog-training-harriet",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-harriet"
+  },
+  {
+    "from": "/qld/dog-training-hawkwood",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-hawkwood"
+  },
+  {
+    "from": "/qld/dog-training-highworth",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-highworth"
+  },
+  {
+    "from": "/qld/dog-training-horse-camp",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-horse-camp"
+  },
+  {
+    "from": "/qld/dog-training-horton",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-horton"
+  },
+  {
+    "from": "/qld/dog-training-humphery",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-humphery"
+  },
+  {
+    "from": "/qld/dog-training-hunchy",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-hunchy"
+  },
+  {
+    "from": "/qld/dog-training-ideraway",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-ideraway"
+  },
+  {
+    "from": "/qld/dog-training-ilkley",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-ilkley"
+  },
+  {
+    "from": "/qld/dog-training-image-flat",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-image-flat"
+  },
+  {
+    "from": "/qld/dog-training-imbil",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-imbil"
+  },
+  {
+    "from": "/qld/dog-training-innes-park",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-innes-park"
+  },
+  {
+    "from": "/qld/dog-training-inskip",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-inskip"
+  },
+  {
+    "from": "/qld/dog-training-isis",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-isis"
+  },
+  {
+    "from": "/qld/dog-training-isis-river",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-isis-river"
+  },
+  {
+    "from": "/qld/dog-training-jones-hill",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-jones-hill"
+  },
+  {
+    "from": "/qld/dog-training-kalkie",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kalkie"
+  },
+  {
+    "from": "/qld/dog-training-kalpowar",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kalpowar"
+  },
+  {
+    "from": "/qld/dog-training-kandanga",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kandanga"
+  },
+  {
+    "from": "/qld/dog-training-kandanga-creek",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kandanga-creek"
+  },
+  {
+    "from": "/qld/dog-training-kapaldo",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kapaldo"
+  },
+  {
+    "from": "/qld/dog-training-kenilworth",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kenilworth"
+  },
+  {
+    "from": "/qld/dog-training-kensington",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kensington"
+  },
+  {
+    "from": "/qld/dog-training-kepnock",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kepnock"
+  },
+  {
+    "from": "/qld/dog-training-kiamba",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kiamba"
+  },
+  {
+    "from": "/qld/dog-training-kia-ora",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kia-ora"
+  },
+  {
+    "from": "/qld/dog-training-kidaman-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kidaman-creek"
+  },
+  {
+    "from": "/qld/dog-training-kiels-mountain",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kiels-mountain"
+  },
+  {
+    "from": "/qld/dog-training-kinbombi",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kinbombi"
+  },
+  {
+    "from": "/qld/dog-training-kings-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kings-beach"
+  },
+  {
+    "from": "/qld/dog-training-kinkuna",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kinkuna"
+  },
+  {
+    "from": "/qld/dog-training-kolonga",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kolonga"
+  },
+  {
+    "from": "/qld/dog-training-kulangoor",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kulangoor"
+  },
+  {
+    "from": "/qld/dog-training-kullogum",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kullogum"
+  },
+  {
+    "from": "/qld/dog-training-kuluin",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kuluin"
+  },
+  {
+    "from": "/qld/dog-training-kunda-park",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kunda-park"
+  },
+  {
+    "from": "/qld/dog-training-kureelpa",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kureelpa"
+  },
+  {
+    "from": "/qld/dog-training-kybong",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-kybong"
+  },
+  {
+    "from": "/qld/dog-training-lagoon-pocket",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-lagoon-pocket"
+  },
+  {
+    "from": "/qld/dog-training-lake-borumba",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-lake-borumba"
+  },
+  {
+    "from": "/qld/dog-training-lake-monduran",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-lake-monduran"
+  },
+  {
+    "from": "/qld/dog-training-lakeside",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-lakeside"
+  },
+  {
+    "from": "/qld/dog-training-landers-shoot",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-landers-shoot"
+  },
+  {
+    "from": "/qld/dog-training-landsborough",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-landsborough"
+  },
+  {
+    "from": "/qld/dog-training-langshaw",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-langshaw"
+  },
+  {
+    "from": "/qld/dog-training-little-mountain",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-little-mountain"
+  },
+  {
+    "from": "/qld/dog-training-long-flat",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-long-flat"
+  },
+  {
+    "from": "/qld/dog-training-lower-wonga",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-lower-wonga"
+  },
+  {
+    "from": "/qld/dog-training-maleny",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-maleny"
+  },
+  {
+    "from": "/qld/dog-training-malmoe",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-malmoe"
+  },
+  {
+    "from": "/qld/dog-training-manumbar",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-manumbar"
+  },
+  {
+    "from": "/qld/dog-training-manyung",
+    "to": "/areas-we-serve",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-manyung"
+  },
+  {
+    "from": "/qld/dog-training-mapleton",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mapleton"
+  },
+  {
+    "from": "/qld/dog-training-marcoola",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-marcoola"
+  },
+  {
+    "from": "/qld/dog-training-maroochydore",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-maroochydore"
+  },
+  {
+    "from": "/qld/dog-training-maroochy-river",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-maroochy-river"
+  },
+  {
+    "from": "/qld/dog-training-maroondan",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-maroondan"
+  },
+  {
+    "from": "/qld/dog-training-marys-creek",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-marys-creek"
+  },
+  {
+    "from": "/qld/dog-training-mcilwraith",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mcilwraith"
+  },
+  {
+    "from": "/qld/dog-training-mcintosh-creek",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mcintosh-creek"
+  },
+  {
+    "from": "/qld/dog-training-meadowvale",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-meadowvale"
+  },
+  {
+    "from": "/qld/dog-training-melawondi",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-melawondi"
+  },
+  {
+    "from": "/qld/dog-training-meridan-plains",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-meridan-plains"
+  },
+  {
+    "from": "/qld/dog-training-miara",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-miara"
+  },
+  {
+    "from": "/qld/dog-training-millbank",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-millbank"
+  },
+  {
+    "from": "/qld/dog-training-mingo",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mingo"
+  },
+  {
+    "from": "/qld/dog-training-minyama",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-minyama"
+  },
+  {
+    "from": "/qld/dog-training-miva",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-miva"
+  },
+  {
+    "from": "/qld/dog-training-moffat-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-moffat-beach"
+  },
+  {
+    "from": "/qld/dog-training-molangul",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-molangul"
+  },
+  {
+    "from": "/qld/dog-training-monal",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-monal"
+  },
+  {
+    "from": "/qld/dog-training-monduran",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-monduran"
+  },
+  {
+    "from": "/qld/dog-training-monkland",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-monkland"
+  },
+  {
+    "from": "/qld/dog-training-monogorilby",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-monogorilby"
+  },
+  {
+    "from": "/qld/dog-training-mon-repos",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mon-repos"
+  },
+  {
+    "from": "/qld/dog-training-mons",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mons"
+  },
+  {
+    "from": "/qld/dog-training-montville",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-montville"
+  },
+  {
+    "from": "/qld/dog-training-moolboolaman",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-moolboolaman"
+  },
+  {
+    "from": "/qld/dog-training-mooloo",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mooloo"
+  },
+  {
+    "from": "/qld/dog-training-mooloolaba",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mooloolaba"
+  },
+  {
+    "from": "/qld/dog-training-mooloolah-valley",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mooloolah-valley"
+  },
+  {
+    "from": "/qld/dog-training-moonford",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-moonford"
+  },
+  {
+    "from": "/qld/dog-training-moore-park-beach",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-moore-park-beach"
+  },
+  {
+    "from": "/qld/dog-training-moorland",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-moorland"
+  },
+  {
+    "from": "/qld/dog-training-morganville",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-morganville"
+  },
+  {
+    "from": "/qld/dog-training-mothar-mountain",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mothar-mountain"
+  },
+  {
+    "from": "/qld/dog-training-mountain-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mountain-creek"
+  },
+  {
+    "from": "/qld/dog-training-mount-coolum",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mount-coolum"
+  },
+  {
+    "from": "/qld/dog-training-mount-debateable",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mount-debateable"
+  },
+  {
+    "from": "/qld/dog-training-mount-lawless",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mount-lawless"
+  },
+  {
+    "from": "/qld/dog-training-mount-mellum",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mount-mellum"
+  },
+  {
+    "from": "/qld/dog-training-mount-steadman",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mount-steadman"
+  },
+  {
+    "from": "/qld/dog-training-moy-pocket",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-moy-pocket"
+  },
+  {
+    "from": "/qld/dog-training-mudjimba",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mudjimba"
+  },
+  {
+    "from": "/qld/dog-training-mudlo",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mudlo"
+  },
+  {
+    "from": "/qld/dog-training-mulgildie",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mulgildie"
+  },
+  {
+    "from": "/qld/dog-training-mullett-creek",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mullett-creek"
+  },
+  {
+    "from": "/qld/dog-training-mundowran",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mundowran"
+  },
+  {
+    "from": "/qld/dog-training-mundubbera",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mundubbera"
+  },
+  {
+    "from": "/qld/dog-training-mungungo",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mungungo"
+  },
+  {
+    "from": "/qld/dog-training-mungy",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-mungy"
+  },
+  {
+    "from": "/qld/dog-training-nahrunda",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-nahrunda"
+  },
+  {
+    "from": "/qld/dog-training-nambour",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-nambour"
+  },
+  {
+    "from": "/qld/dog-training-nearum",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-nearum"
+  },
+  {
+    "from": "/qld/dog-training-neerdie",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-neerdie"
+  },
+  {
+    "from": "/qld/dog-training-neusa-vale",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-neusa-vale"
+  },
+  {
+    "from": "/qld/dog-training-new-moonta",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-new-moonta"
+  },
+  {
+    "from": "/qld/dog-training-ninderry",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-ninderry"
+  },
+  {
+    "from": "/qld/dog-training-north-arm",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-north-arm"
+  },
+  {
+    "from": "/qld/dog-training-north-gregory",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-north-gregory"
+  },
+  {
+    "from": "/qld/dog-training-norville",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-norville"
+  },
+  {
+    "from": "/qld/dog-training-oakview",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-oakview"
+  },
+  {
+    "from": "/qld/dog-training-oakwood",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-oakwood"
+  },
+  {
+    "from": "/qld/dog-training-obil-bil",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-obil-bil"
+  },
+  {
+    "from": "/qld/dog-training-obi-obi",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-obi-obi"
+  },
+  {
+    "from": "/qld/dog-training-old-cooranga",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-old-cooranga"
+  },
+  {
+    "from": "/qld/dog-training-pacific-paradise",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-pacific-paradise"
+  },
+  {
+    "from": "/qld/dog-training-palmview",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-palmview"
+  },
+  {
+    "from": "/qld/dog-training-palmwoods",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-palmwoods"
+  },
+  {
+    "from": "/qld/dog-training-parklands",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-parklands"
+  },
+  {
+    "from": "/qld/dog-training-parrearra",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-parrearra"
+  },
+  {
+    "from": "/qld/dog-training-peachester",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-peachester"
+  },
+  {
+    "from": "/qld/dog-training-pelican-waters",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-pelican-waters"
+  },
+  {
+    "from": "/qld/dog-training-penwhaupell",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-penwhaupell"
+  },
+  {
+    "from": "/qld/dog-training-peregian-springs",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-peregian-springs"
+  },
+  {
+    "from": "/qld/dog-training-perwillowen",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-perwillowen"
+  },
+  {
+    "from": "/qld/dog-training-philpott",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-philpott"
+  },
+  {
+    "from": "/qld/dog-training-pie-creek",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-pie-creek"
+  },
+  {
+    "from": "/qld/dog-training-pile-gully",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-pile-gully"
+  },
+  {
+    "from": "/qld/dog-training-pine-creek",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-pine-creek"
+  },
+  {
+    "from": "/qld/dog-training-point-arkwright",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-point-arkwright"
+  },
+  {
+    "from": "/qld/dog-training-promisedland",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-promisedland"
+  },
+  {
+    "from": "/qld/dog-training-qunaba",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-qunaba"
+  },
+  {
+    "from": "/qld/dog-training-rawbelle",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-rawbelle"
+  },
+  {
+    "from": "/qld/dog-training-redhill-farms",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-redhill-farms"
+  },
+  {
+    "from": "/qld/dog-training-redridge",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-redridge"
+  },
+  {
+    "from": "/qld/dog-training-reesville",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-reesville"
+  },
+  {
+    "from": "/qld/dog-training-reids-creek",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-reids-creek"
+  },
+  {
+    "from": "/qld/dog-training-riverleigh",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-riverleigh"
+  },
+  {
+    "from": "/qld/dog-training-rosemount",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-rosemount"
+  },
+  {
+    "from": "/qld/dog-training-ross-creek",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-ross-creek"
+  },
+  {
+    "from": "/qld/dog-training-rubyanna",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-rubyanna"
+  },
+  {
+    "from": "/qld/dog-training-scotchy-pocket",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-scotchy-pocket"
+  },
+  {
+    "from": "/qld/dog-training-scrubby-creek",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-scrubby-creek"
+  },
+  {
+    "from": "/qld/dog-training-selene",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-selene"
+  },
+  {
+    "from": "/qld/dog-training-sexton",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-sexton"
+  },
+  {
+    "from": "/qld/dog-training-sharon",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-sharon"
+  },
+  {
+    "from": "/qld/dog-training-shelly-beach",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-shelly-beach"
+  },
+  {
+    "from": "/qld/dog-training-sippy-downs",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-sippy-downs"
+  },
+  {
+    "from": "/qld/dog-training-skyring-reserve",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-skyring-reserve"
+  },
+  {
+    "from": "/qld/dog-training-south-bingera",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-south-bingera"
+  },
+  {
+    "from": "/qld/dog-training-south-kolan",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-south-kolan"
+  },
+  {
+    "from": "/qld/dog-training-southside",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-southside"
+  },
+  {
+    "from": "/qld/dog-training-splinter-creek",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-splinter-creek"
+  },
+  {
+    "from": "/qld/dog-training-st-agnes",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-st-agnes"
+  },
+  {
+    "from": "/qld/dog-training-st-kilda",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-st-kilda"
+  },
+  {
+    "from": "/qld/dog-training-stockhaven",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-stockhaven"
+  },
+  {
+    "from": "/qld/dog-training-svensson-heights",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-svensson-heights"
+  },
+  {
+    "from": "/qld/dog-training-takilberan",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-takilberan"
+  },
+  {
+    "from": "/qld/dog-training-tamaree",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-tamaree"
+  },
+  {
+    "from": "/qld/dog-training-tanawha",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-tanawha"
+  },
+  {
+    "from": "/qld/dog-training-tandur",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-tandur"
+  },
+  {
+    "from": "/qld/dog-training-tansey",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-tansey"
+  },
+  {
+    "from": "/qld/dog-training-tellebang",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-tellebang"
+  },
+  {
+    "from": "/qld/dog-training-thabeban",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-thabeban"
+  },
+  {
+    "from": "/qld/dog-training-the-dawn",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-the-dawn"
+  },
+  {
+    "from": "/qld/dog-training-theebine",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-theebine"
+  },
+  {
+    "from": "/qld/dog-training-the-limits",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-the-limits"
+  },
+  {
+    "from": "/qld/dog-training-the-palms",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-the-palms"
+  },
+  {
+    "from": "/qld/dog-training-three-moon",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-three-moon"
+  },
+  {
+    "from": "/qld/dog-training-tin-can-bay",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-tin-can-bay"
+  },
+  {
+    "from": "/qld/dog-training-tirroan",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-tirroan"
+  },
+  {
+    "from": "/qld/dog-training-toolara-forest",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-toolara-forest"
+  },
+  {
+    "from": "/qld/dog-training-toondahra",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-toondahra"
+  },
+  {
+    "from": "/qld/dog-training-towen-mountain",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-towen-mountain"
+  },
+  {
+    "from": "/qld/dog-training-traveston",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-traveston"
+  },
+  {
+    "from": "/qld/dog-training-tuchekoi",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-tuchekoi"
+  },
+  {
+    "from": "/qld/dog-training-twin-waters",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-twin-waters"
+  },
+  {
+    "from": "/qld/dog-training-two-mile",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-two-mile"
+  },
+  {
+    "from": "/qld/dog-training-upper-glastonbury",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-upper-glastonbury"
+  },
+  {
+    "from": "/qld/dog-training-upper-kandanga",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-upper-kandanga"
+  },
+  {
+    "from": "/qld/dog-training-valdora",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-valdora"
+  },
+  {
+    "from": "/qld/dog-training-ventnor",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-ventnor"
+  },
+  {
+    "from": "/qld/dog-training-verrierdale",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-verrierdale"
+  },
+  {
+    "from": "/qld/dog-training-veteran",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-veteran"
+  },
+  {
+    "from": "/qld/dog-training-victory-heights",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-victory-heights"
+  },
+  {
+    "from": "/qld/dog-training-wahoon",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wahoon"
+  },
+  {
+    "from": "/qld/dog-training-walkervale",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-walkervale"
+  },
+  {
+    "from": "/qld/dog-training-wallaville",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wallaville"
+  },
+  {
+    "from": "/qld/dog-training-wallu",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wallu"
+  },
+  {
+    "from": "/qld/dog-training-warana",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-warana"
+  },
+  {
+    "from": "/qld/dog-training-watalgan",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-watalgan"
+  },
+  {
+    "from": "/qld/dog-training-wateranga",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wateranga"
+  },
+  {
+    "from": "/qld/dog-training-waterloo",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-waterloo"
+  },
+  {
+    "from": "/qld/dog-training-welcome-creek",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-welcome-creek"
+  },
+  {
+    "from": "/qld/dog-training-wetheron",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wetheron"
+  },
+  {
+    "from": "/qld/dog-training-weyba-downs",
+    "to": "/qld/dog-training-noosa",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-weyba-downs"
+  },
+  {
+    "from": "/qld/dog-training-widgee",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-widgee"
+  },
+  {
+    "from": "/qld/dog-training-wilsons-pocket",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wilsons-pocket"
+  },
+  {
+    "from": "/qld/dog-training-wilson-valley",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wilson-valley"
+  },
+  {
+    "from": "/qld/dog-training-windermere",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-windermere"
+  },
+  {
+    "from": "/qld/dog-training-winfield",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-winfield"
+  },
+  {
+    "from": "/qld/dog-training-witta",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-witta"
+  },
+  {
+    "from": "/qld/dog-training-wolvi",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wolvi"
+  },
+  {
+    "from": "/qld/dog-training-wonbah",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wonbah"
+  },
+  {
+    "from": "/qld/dog-training-wonbah-forest",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wonbah-forest"
+  },
+  {
+    "from": "/qld/dog-training-woodgate",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-woodgate"
+  },
+  {
+    "from": "/qld/dog-training-woodmillar",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-woodmillar"
+  },
+  {
+    "from": "/qld/dog-training-woolooga",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-woolooga"
+  },
+  {
+    "from": "/qld/dog-training-woombye",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-woombye"
+  },
+  {
+    "from": "/qld/dog-training-woondum",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-woondum"
+  },
+  {
+    "from": "/qld/dog-training-woongarra",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-woongarra"
+  },
+  {
+    "from": "/qld/dog-training-wootha",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wootha"
+  },
+  {
+    "from": "/qld/dog-training-woowoonga",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-woowoonga"
+  },
+  {
+    "from": "/qld/dog-training-wrattens-forest",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wrattens-forest"
+  },
+  {
+    "from": "/qld/dog-training-wurtulla",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wurtulla"
+  },
+  {
+    "from": "/qld/dog-training-wuruma-dam",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-wuruma-dam"
+  },
+  {
+    "from": "/qld/dog-training-yandaran",
+    "to": "/qld/dog-training-bundaberg",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-yandaran"
+  },
+  {
+    "from": "/qld/dog-training-yandina",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-yandina"
+  },
+  {
+    "from": "/qld/dog-training-yandina-creek",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-yandina-creek"
+  },
+  {
+    "from": "/qld/dog-training-yaroomba",
+    "to": "/qld/dog-training-sunshine-coast",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-yaroomba"
+  },
+  {
+    "from": "/qld/dog-training-yarrol",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-yarrol"
+  },
+  {
+    "from": "/qld/dog-training-yenda",
+    "to": "/service/dog-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-yenda"
+  },
+  {
+    "from": "/qld/dog-training-fraser-coast",
+    "to": "/qld/dog-training-hervey-bay",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-fraser-coast"
+  },
+  {
+    "from": "/stay-and-train-or-traditional-classes-which-training-format-fits-your-dog",
+    "to": "/board-and-train-vs-classes",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/stay-and-train-or-traditional-classes-which-training-format-fits-your-dog"
+  },
+  {
+    "from": "/why-farm-life-helps-anxious-dogs",
+    "to": "/why-farm-life-is-the-ultimate-confidence-builder-for-dogs",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/why-farm-life-helps-anxious-dogs"
+  },
+  {
+    "from": "/qld/dog-training-rainbow-beach",
+    "to": "/qld/dog-training-gympie",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/qld/dog-training-rainbow-beach"
+  },
+  {
+    "from": "/can-anxiety-training-for-dogs-help-your-dog-feel-safe-again",
+    "to": "/service/dog-behaviour-training",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/can-anxiety-training-for-dogs-help-your-dog-feel-safe-again"
+  },
+  {
+    "from": "/how-can-you-board-an-aggressive-dog-with-kindness",
+    "to": "/how-to-ease-your-dogs-kennel-anxiety-before-boarding",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/how-can-you-board-an-aggressive-dog-with-kindness"
+  },
+  {
+    "from": "/brisbane-dog-boarding-checklist",
+    "to": "/dog-boarding-checklist",
+    "code": 301,
+    "at": "2026-12-15T07:40:07.954Z",
+    "fromRaw": "/brisbane-dog-boarding-checklist"
   }
 ]
