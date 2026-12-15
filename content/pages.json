@@ -743,7 +743,7 @@
   },
   {
     "id": "pg-53",
-    "path": "/christmas-new-year-dog-boarding-2",
+    "path": "/christmas-new-year-dog-boarding",
     "type": "page",
     "title": "Christmas and New Year Dog Boarding QLD | The Mutts Nuts",
     "seoTitle": "Christmas and New Year Dog Boarding QLD | The Mutts Nuts",
@@ -751,10 +751,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
+    "updatedAt": "2026-12-15T00:58:08.628Z",
     "updatedBy": "derek"
   },
   {
