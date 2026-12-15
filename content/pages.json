@@ -772,7 +772,7 @@
   },
   {
     "id": "pg-49",
-    "path": "/board-and-train-vs-classes-2",
+    "path": "/board-and-train-vs-classes",
     "type": "page",
     "title": "Board and Train vs Weekly Dog Training Classes | The Mutts Nuts",
     "seoTitle": "Board and Train vs Weekly Dog Training Classes | The Mutts Nuts",
@@ -780,11 +780,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T00:54:39.671Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-50",
