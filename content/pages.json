@@ -810,7 +810,7 @@
   },
   {
     "id": "pg-57",
-    "path": "/how-do-you-stop-a-dog-pulling-on-the-lead-2",
+    "path": "/how-do-you-stop-a-dog-pulling-on-the-lead",
     "type": "page",
     "title": "How Do You Stop a Dog Pulling on the Lead? | The Mutts Nuts",
     "seoTitle": "How Do You Stop a Dog Pulling on the Lead? | The Mutts Nuts",
@@ -818,10 +818,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
+    "updatedAt": "2026-12-15T01:00:36.747Z",
     "updatedBy": "derek"
   },
   {
