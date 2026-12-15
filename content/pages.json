@@ -1126,7 +1126,7 @@
   },
   {
     "id": "pg-75",
-    "path": "/why-dog-ignores-sit-commands-at-the-park-2",
+    "path": "/why-dog-ignores-sit-commands-at-the-park",
     "type": "page",
     "title": "Dog Won't Sit at the Park? Fix Outdoor Obedience",
     "seoTitle": "Dog Won't Sit at the Park? Fix Outdoor Obedience",
@@ -1134,10 +1134,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:37.237Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:37.237Z",
+    "updatedAt": "2026-12-15T01:17:10.810Z",
     "updatedBy": "derek"
   },
   {
