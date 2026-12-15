@@ -933,7 +933,7 @@
   },
   {
     "id": "pg-64",
-    "path": "/how-to-train-a-dog-to-stop-barking-2",
+    "path": "/how-to-train-a-dog-to-stop-barking",
     "type": "page",
     "title": "How to Train a Dog to Stop Barking, Calmly",
     "seoTitle": "How to Train a Dog to Stop Barking, Calmly",
@@ -941,10 +941,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
+    "updatedAt": "2026-12-15T01:08:53.322Z",
     "updatedBy": "derek"
   },
   {
