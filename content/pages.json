@@ -1168,5 +1168,53 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T00:05:30.767Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-74",
+    "path": "/when-should-you-choose-stay-and-train-dog-training-2",
+    "type": "page",
+    "title": "Is Residential Training Right for Your Dog? A Checklist",
+    "seoTitle": "Is Residential Training Right for Your Dog? A Checklist",
+    "seoDescription": "The questions that tell you whether your dog would do better living with a trainer for a while than going to a weekly class. No sales pitch.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-15T00:05:37.237Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-15T00:05:37.237Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-75",
+    "path": "/why-dog-ignores-sit-commands-at-the-park-2",
+    "type": "page",
+    "title": "Dog Won't Sit at the Park? Fix Outdoor Obedience",
+    "seoTitle": "Dog Won't Sit at the Park? Fix Outdoor Obedience",
+    "seoDescription": "Your dog sits at home but goes deaf at the park. Why the environment changes everything, common handler mistakes and step by step fixes.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-15T00:05:37.237Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-15T00:05:37.237Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-76",
+    "path": "/why-farm-life-is-the-ultimate-confidence-builder-for-dogs-2",
+    "type": "page",
+    "title": "Why Farm Life Builds Confidence in Anxious Dogs | The Mutts Nuts",
+    "seoTitle": "Why Farm Life Builds Confidence in Anxious Dogs | The Mutts Nuts",
+    "seoDescription": "Why space, routine and calm farm days help nervous and anxious dogs build confidence, settle and learn, before any formal training begins.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-15T00:05:37.237Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-15T00:05:37.237Z",
+    "updatedBy": "derek"
   }
 ]
