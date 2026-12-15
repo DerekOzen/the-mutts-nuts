@@ -1003,7 +1003,7 @@
   },
   {
     "id": "pg-68",
-    "path": "/rescue-dog-decompression-newly-adopted-dog-adjust-2",
+    "path": "/rescue-dog-decompression-newly-adopted-dog-adjust",
     "type": "page",
     "title": "Rescue Dog Decompression: A 14 Day Plan | The Mutts Nuts",
     "seoTitle": "Rescue Dog Decompression: A 14 Day Plan | The Mutts Nuts",
@@ -1011,11 +1011,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T01:10:57.380Z",
+    "updatedBy": "derek",
+    "category": "Blog"
   },
   {
     "id": "pg-69",
