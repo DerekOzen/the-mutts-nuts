@@ -807,7 +807,7 @@
   },
   {
     "id": "pg-51",
-    "path": "/bowen-therapy-for-dogs-what-it-is-and-why-it-works-2",
+    "path": "/bowen-therapy-for-dogs-what-it-is-and-why-it-works",
     "type": "page",
     "title": "What Is Bowen Therapy for Dogs? How It Works",
     "seoTitle": "What Is Bowen Therapy for Dogs? How It Works",
@@ -815,11 +815,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T00:55:58.397Z",
+    "updatedBy": "derek",
+    "category": "Blog"
   },
   {
     "id": "pg-52",
