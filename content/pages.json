@@ -1216,5 +1216,53 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T00:05:37.237Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-77",
+    "path": "/dog-behaviour-training",
+    "type": "page",
+    "title": "Dog Behaviour Training for Anxious and Nervous Dogs",
+    "seoTitle": "Dog Behaviour Training for Anxious and Nervous Dogs",
+    "seoDescription": "Everyday dog behaviour training for anxious, nervous and rescue dogs at our Degilbo farm: manners, impulse control and confidence. Sessions from $120.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-15T00:05:53.246Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-15T00:05:53.246Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-78",
+    "path": "/dog-boarding",
+    "type": "page",
+    "title": "Kennel-Free Dog Boarding on a QLD Farm | The Mutts Nuts",
+    "seoTitle": "Kennel-Free Dog Boarding on a QLD Farm | The Mutts Nuts",
+    "seoDescription": "Kennel-free, home-style dog boarding on a 160 acre farm at Degilbo QLD from $66 a night. A dog farm stay with farmhouse sleeps, long stays welcome.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-15T00:05:53.246Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-15T00:05:53.246Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-79",
+    "path": "/dog-training",
+    "type": "page",
+    "title": "Dog Boarding and Training | Residential Stay & Train QLD",
+    "seoTitle": "Dog Boarding and Training | Residential Stay & Train QLD",
+    "seoDescription": "Dog boarding and training at our Degilbo farm. Residential Stay & Train is $2,500, balanced training, one dog at a time, with pick-up and drop-off included.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-15T00:05:53.246Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-15T00:05:53.246Z",
+    "updatedBy": "derek"
   }
 ]
