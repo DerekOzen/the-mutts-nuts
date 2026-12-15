@@ -776,7 +776,7 @@
   },
   {
     "id": "pg-55",
-    "path": "/how-do-dogs-get-kennel-cough-2",
+    "path": "/how-do-dogs-get-kennel-cough",
     "type": "page",
     "title": "How Do Dogs Get Kennel Cough? Spread and Warning Signs",
     "seoTitle": "How Do Dogs Get Kennel Cough? Spread and Warning Signs",
@@ -784,10 +784,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
+    "updatedAt": "2026-12-15T00:59:13.219Z",
     "updatedBy": "derek"
   },
   {
