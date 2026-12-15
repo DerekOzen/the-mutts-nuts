@@ -916,7 +916,7 @@
   },
   {
     "id": "pg-63",
-    "path": "/how-to-toilet-train-a-dog-2",
+    "path": "/how-to-toilet-train-a-dog",
     "type": "page",
     "title": "How to Toilet Train a Dog: Week by Week Guide",
     "seoTitle": "How to Toilet Train a Dog: Week by Week Guide",
@@ -924,10 +924,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
+    "updatedAt": "2026-12-15T01:08:25.467Z",
     "updatedBy": "derek"
   },
   {
