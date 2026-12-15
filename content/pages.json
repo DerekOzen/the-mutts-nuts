@@ -1038,7 +1038,7 @@
   },
   {
     "id": "pg-70",
-    "path": "/signs-your-dog-needs-behaviour-training-2",
+    "path": "/signs-your-dog-needs-behaviour-training",
     "type": "page",
     "title": "7 Signs Your Dog Needs Behaviour Training | The Mutts Nuts",
     "seoTitle": "7 Signs Your Dog Needs Behaviour Training | The Mutts Nuts",
@@ -1046,11 +1046,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T01:12:52.349Z",
+    "updatedBy": "derek",
+    "category": "Blog"
   },
   {
     "id": "pg-71",
