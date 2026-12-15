@@ -968,7 +968,7 @@
   },
   {
     "id": "pg-66",
-    "path": "/professional-dog-training-vs-diy-youtube-2",
+    "path": "/professional-dog-training-vs-diy-youtube",
     "type": "page",
     "title": "Professional Dog Training vs DIY YouTube Lessons",
     "seoTitle": "Professional Dog Training vs DIY YouTube Lessons",
@@ -976,11 +976,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T01:09:53.125Z",
+    "updatedBy": "derek",
+    "category": "Blog"
   },
   {
     "id": "pg-67",
