@@ -793,7 +793,7 @@
   },
   {
     "id": "pg-56",
-    "path": "/how-dog-training-transforms-everyday-behaviour-2",
+    "path": "/how-dog-training-transforms-everyday-behaviour",
     "type": "page",
     "title": "How Dog Training Improves Everyday Behaviour",
     "seoTitle": "How Dog Training Improves Everyday Behaviour",
@@ -801,10 +801,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:30.767Z",
+    "updatedAt": "2026-12-15T00:59:57.220Z",
     "updatedBy": "derek"
   },
   {
