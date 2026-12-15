@@ -13,7 +13,9 @@
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:44:33.440Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-2",
@@ -29,7 +31,9 @@
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:45:51.409Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-9",
@@ -45,7 +49,9 @@
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:44:33.440Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-21",
@@ -62,7 +68,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:45:04.254Z",
     "updatedBy": "derek",
-    "isHome": true
+    "isHome": true,
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-23",
@@ -78,7 +86,9 @@
     "createdAt": "2026-12-14T10:36:15.000Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:44:33.440Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-29",
@@ -94,7 +104,9 @@
     "createdAt": "2026-12-14T10:36:20.198Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:44:33.440Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-30",
@@ -111,7 +123,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:52:18.360Z",
     "updatedBy": "derek",
-    "noindex": true
+    "noindex": true,
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-37",
@@ -127,7 +141,9 @@
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:50:59.389Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-38",
@@ -143,7 +159,9 @@
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:50:35.337Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-39",
@@ -159,7 +177,9 @@
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:49:30.040Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-40",
@@ -175,7 +195,9 @@
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:50:35.337Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-41",
@@ -191,7 +213,9 @@
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:51:42.094Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-42",
@@ -207,7 +231,9 @@
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:51:42.094Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-43",
@@ -223,7 +249,9 @@
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:51:42.094Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-44",
@@ -239,7 +267,9 @@
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:51:42.094Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-45",
@@ -255,7 +285,9 @@
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:51:42.094Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-46",
@@ -271,7 +303,9 @@
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:51:42.094Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-47",
@@ -287,7 +321,9 @@
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:51:42.094Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-48",
@@ -303,7 +339,9 @@
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-14T10:51:42.094Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-49",
@@ -320,7 +358,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T00:54:39.671Z",
     "updatedBy": "derek",
-    "category": "Services"
+    "category": "Services",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-50",
@@ -336,7 +376,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T00:55:07.531Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-51",
@@ -353,7 +395,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T00:55:58.397Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-52",
@@ -370,7 +414,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T00:56:52.853Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-53",
@@ -386,7 +432,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T00:58:08.628Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-54",
@@ -402,7 +450,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:20:44.738Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-55",
@@ -418,7 +468,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T00:59:13.219Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-56",
@@ -434,7 +486,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T00:59:57.220Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-57",
@@ -450,7 +504,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:00:36.747Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-58",
@@ -467,7 +523,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:01:52.611Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-59",
@@ -484,7 +542,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:02:24.581Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-60",
@@ -501,7 +561,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:04:02.287Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-61",
@@ -517,7 +579,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:04:43.177Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-62",
@@ -534,7 +598,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:05:34.838Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-63",
@@ -550,7 +616,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:08:25.467Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-64",
@@ -566,7 +634,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:08:53.322Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-65",
@@ -583,7 +653,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:09:25.522Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-66",
@@ -600,7 +672,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:09:53.125Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-67",
@@ -616,7 +690,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:10:23.358Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-68",
@@ -633,7 +709,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:10:57.380Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-69",
@@ -649,7 +727,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:12:17.260Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-70",
@@ -666,7 +746,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:12:52.349Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-71",
@@ -682,7 +764,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:14:28.339Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-72",
@@ -698,7 +782,9 @@
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:14:55.388Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-73",
@@ -715,7 +801,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:15:26.922Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-74",
@@ -732,7 +820,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:15:57.061Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-75",
@@ -748,7 +838,9 @@
     "createdAt": "2026-12-15T00:05:37.237Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:17:10.810Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   },
   {
     "id": "pg-76",
@@ -765,6 +857,8 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T01:17:45.474Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/julz-powell-portrait.webp",
+    "featuredImageAlt": "Julz at the farm gate in Degilbo"
   }
 ]
