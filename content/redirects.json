@@ -75,5 +75,12 @@
     "code": 301,
     "at": "2026-12-14T10:51:43.609Z",
     "fromRaw": "/dog-training-sunshine-coast"
+  },
+  {
+    "from": "/dog-boarding",
+    "to": "/service/dog-boarding",
+    "code": 301,
+    "at": "2026-12-15T01:31:02.759Z",
+    "fromRaw": "/dog-boarding"
   }
 ]
