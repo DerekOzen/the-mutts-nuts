@@ -1108,7 +1108,7 @@
   },
   {
     "id": "pg-74",
-    "path": "/when-should-you-choose-stay-and-train-dog-training-2",
+    "path": "/when-should-you-choose-stay-and-train-dog-training",
     "type": "page",
     "title": "Is Residential Training Right for Your Dog? A Checklist",
     "seoTitle": "Is Residential Training Right for Your Dog? A Checklist",
@@ -1116,11 +1116,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T00:05:37.237Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T00:05:37.237Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T01:15:57.061Z",
+    "updatedBy": "derek",
+    "category": "Blog"
   },
   {
     "id": "pg-75",
