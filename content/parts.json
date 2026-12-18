@@ -94,7 +94,8 @@
     "fonts": [
       "https://fonts.googleapis.com/css2?family=Rammetto+One&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap"
     ],
-    "updatedAt": "2026-12-18T02:26:42.504Z"
+    "updatedAt": "2026-12-18T02:28:35.868Z",
+    "deleted": true
   },
   {
     "id": "footer-4",
