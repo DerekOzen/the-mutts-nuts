@@ -25,10 +25,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T02:30:09.939Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:30:09.939Z",
+    "updatedAt": "2026-12-18T02:30:22.307Z",
     "updatedBy": "derek"
   },
   {
