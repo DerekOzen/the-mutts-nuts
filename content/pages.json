@@ -934,7 +934,7 @@
   },
   {
     "id": "pg-81",
-    "path": "/book-appointment-2",
+    "path": "/book-appointment",
     "type": "page",
     "title": "Book a Stay or Session | The Mutts Nuts",
     "seoTitle": "Book a Stay or Session | The Mutts Nuts",
@@ -942,10 +942,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:15:19.741Z",
+    "updatedAt": "2026-12-18T00:51:38.344Z",
     "updatedBy": "derek"
   },
   {
