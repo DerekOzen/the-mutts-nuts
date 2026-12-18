@@ -900,7 +900,7 @@
   },
   {
     "id": "pg-79",
-    "path": "/areas-we-serve-2",
+    "path": "/areas-we-serve",
     "type": "page",
     "title": "Areas We Serve | Pick-up Towns and Costs | The Mutts Nuts",
     "seoTitle": "Areas We Serve | Pick-up Towns and Costs | The Mutts Nuts",
@@ -908,10 +908,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:15:19.741Z",
+    "updatedAt": "2026-12-18T00:51:10.952Z",
     "updatedBy": "derek"
   },
   {
