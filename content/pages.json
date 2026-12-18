@@ -124,8 +124,9 @@
     "status": "published",
     "createdAt": "2026-12-18T02:30:09.939Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:30:32.756Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:35:34.640Z",
+    "updatedBy": "derek",
+    "noindex": true
   },
   {
     "id": "pg-10",
