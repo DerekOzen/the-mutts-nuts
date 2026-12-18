@@ -28,13 +28,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:50:59.389Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-38",
@@ -46,13 +47,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:50:35.337Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-39",
@@ -64,13 +66,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:49:30.040Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-40",
@@ -82,13 +85,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:43.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:50:35.337Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-41",
@@ -100,13 +104,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:51:42.094Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-42",
@@ -118,13 +123,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:51:42.094Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-43",
@@ -136,13 +142,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:51:42.094Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-44",
@@ -154,13 +161,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:51:42.094Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-45",
@@ -172,13 +180,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:51:42.094Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-46",
@@ -190,13 +199,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:51:42.094Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-47",
@@ -208,13 +218,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:51:42.094Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-48",
@@ -226,13 +237,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T10:36:59.523Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-14T10:51:42.094Z",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-77",
@@ -244,11 +256,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
-    "updatedAt": "2026-12-18T00:14:47.440Z",
+    "status": "deleted",
+    "updatedAt": "2026-12-18T02:27:51.203Z",
     "updatedBy": "derek",
     "createdAt": "2026-12-18T00:14:34.926Z",
-    "createdBy": "derek"
+    "createdBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-78",
@@ -260,11 +273,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:25:19.918Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-79",
@@ -276,11 +290,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:51:10.952Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-80",
@@ -292,11 +307,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:51:24.345Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-81",
@@ -308,11 +324,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:51:38.344Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-82",
@@ -324,11 +341,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:51:55.137Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-83",
@@ -340,11 +358,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:52:12.386Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-84",
@@ -356,11 +375,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:52:27.576Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-85",
@@ -388,11 +408,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:54:07.585Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-87",
@@ -404,11 +425,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:54:22.834Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-88",
@@ -420,11 +442,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:54:37.568Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-89",
@@ -436,11 +459,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:54:50.951Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-90",
@@ -452,11 +476,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:55:06.306Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-91",
@@ -468,11 +493,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:55:22.178Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-92",
@@ -484,11 +510,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:55:38.426Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-93",
@@ -500,11 +527,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:55:53.466Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-94",
@@ -516,11 +544,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:56:09.277Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-95",
@@ -532,11 +561,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:56:24.349Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-96",
@@ -548,11 +578,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:57:11.270Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-98",
@@ -564,11 +595,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:57:24.709Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-99",
@@ -580,11 +612,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:49:39.668Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-100",
@@ -596,11 +629,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:57:38.745Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-101",
@@ -612,11 +646,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:57:51.788Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-102",
@@ -628,11 +663,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:58:06.947Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-103",
@@ -644,11 +680,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:58:21.860Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-104",
@@ -660,11 +697,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:58:37.207Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-105",
@@ -676,11 +714,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:50:31.713Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-106",
@@ -692,11 +731,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:58:52.347Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-107",
@@ -708,11 +748,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:59:06.887Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-108",
@@ -724,11 +765,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:59:21.798Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-109",
@@ -740,11 +782,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:59:36.527Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-110",
@@ -756,11 +799,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:59:50.967Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-111",
@@ -772,11 +816,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:00:08.153Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-112",
@@ -788,10 +833,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T01:00:23.237Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T02:27:51.203Z",
+    "updatedBy": "derek",
+    "isHome": false
   }
 ]
