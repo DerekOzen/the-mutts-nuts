@@ -880,7 +880,7 @@
   },
   {
     "id": "pg-78",
-    "path": "/about-us-2",
+    "path": "/about-us",
     "type": "page",
     "title": "About Julz and the Farm at Degilbo | The Mutts Nuts",
     "seoTitle": "About Julz and the Farm at Degilbo | The Mutts Nuts",
@@ -888,10 +888,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:15:19.741Z",
+    "updatedAt": "2026-12-18T00:25:19.918Z",
     "updatedBy": "derek"
   },
   {
