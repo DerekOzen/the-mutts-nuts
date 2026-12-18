@@ -968,7 +968,7 @@
   },
   {
     "id": "pg-83",
-    "path": "/can-basic-dog-training-help-stop-unwanted-behaviours-2",
+    "path": "/can-basic-dog-training-help-stop-unwanted-behaviours",
     "type": "page",
     "title": "Dog Training Basics: Stop Unwanted Behaviours",
     "seoTitle": "Dog Training Basics: Stop Unwanted Behaviours",
@@ -976,10 +976,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:15:19.741Z",
+    "updatedAt": "2026-12-18T00:52:12.386Z",
     "updatedBy": "derek"
   },
   {
