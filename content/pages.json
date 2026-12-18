@@ -807,13 +807,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-15T00:05:30.767Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T01:14:55.388Z",
+    "updatedAt": "2026-12-18T00:59:14.177Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
-    "featuredImageAlt": "Julz at the farm gate in Degilbo"
+    "featuredImageAlt": "Julz at the farm gate in Degilbo",
+    "isHome": false
   },
   {
     "id": "pg-73",
