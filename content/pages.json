@@ -146,7 +146,7 @@
   },
   {
     "id": "pg-10",
-    "path": "/bowen-therapy-for-dogs",
+    "path": "/service/bowen-therapy-for-dogs",
     "type": "service",
     "title": "Bowen Therapy for Dogs | $40 Sessions, Degilbo QLD",
     "seoTitle": "Bowen Therapy for Dogs | $40 Sessions, Degilbo QLD",
@@ -157,12 +157,12 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:30:53.694Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:31:19.750Z",
+    "updatedAt": "2026-12-18T02:33:58.361Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-11",
-    "path": "/dog-behaviour-training",
+    "path": "/service/dog-behaviour-training",
     "type": "service",
     "title": "Dog Behaviour Training for Anxious and Nervous Dogs",
     "seoTitle": "Dog Behaviour Training for Anxious and Nervous Dogs",
@@ -173,12 +173,12 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:30:53.694Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:31:19.750Z",
+    "updatedAt": "2026-12-18T02:33:58.361Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-12",
-    "path": "/dog-boarding",
+    "path": "/service/dog-boarding",
     "type": "service",
     "title": "Kennel-Free Dog Boarding on a QLD Farm | The Mutts Nuts",
     "seoTitle": "Kennel-Free Dog Boarding on a QLD Farm | The Mutts Nuts",
@@ -189,12 +189,12 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:30:53.694Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:31:19.750Z",
+    "updatedAt": "2026-12-18T02:33:58.361Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-13",
-    "path": "/dog-training",
+    "path": "/service/dog-training",
     "type": "service",
     "title": "Dog Boarding and Training | Residential Stay & Train QLD",
     "seoTitle": "Dog Boarding and Training | Residential Stay & Train QLD",
@@ -205,7 +205,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:30:53.694Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:31:19.750Z",
+    "updatedAt": "2026-12-18T02:33:58.361Z",
     "updatedBy": "derek"
   },
   {
