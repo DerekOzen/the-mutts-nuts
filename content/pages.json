@@ -258,7 +258,7 @@
   },
   {
     "id": "pg-17",
-    "path": "/dog-boarding-bundaberg",
+    "path": "/qld/dog-boarding-bundaberg",
     "type": "location",
     "title": "Dog Boarding Bundaberg | Farm Homestay with Pick-up",
     "seoTitle": "Dog Boarding Bundaberg | Farm Homestay with Pick-up",
@@ -269,12 +269,12 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:32:23.616Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:32:23.616Z",
+    "updatedAt": "2026-12-18T02:34:26.146Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-18",
-    "path": "/dog-boarding-gympie",
+    "path": "/qld/dog-boarding-gympie",
     "type": "location",
     "title": "Dog Boarding Gympie | Farm Stay for Gympie Region Dogs",
     "seoTitle": "Dog Boarding Gympie | Farm Stay for Gympie Region Dogs",
@@ -285,12 +285,12 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:32:23.616Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:32:23.616Z",
+    "updatedAt": "2026-12-18T02:34:26.146Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-19",
-    "path": "/dog-boarding-hervey-bay",
+    "path": "/qld/dog-boarding-hervey-bay",
     "type": "location",
     "title": "Dog Boarding Hervey Bay | Farm Homestay, Fraser Coast",
     "seoTitle": "Dog Boarding Hervey Bay | Farm Homestay, Fraser Coast",
@@ -301,12 +301,12 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:32:23.616Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:32:23.616Z",
+    "updatedAt": "2026-12-18T02:34:26.146Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-20",
-    "path": "/dog-training-bundaberg",
+    "path": "/qld/dog-training-bundaberg",
     "type": "location",
     "title": "Dog Training Bundaberg | Stay & Train on a Farm Nearby",
     "seoTitle": "Dog Training Bundaberg | Stay & Train on a Farm Nearby",
@@ -317,12 +317,12 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:32:23.616Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:32:23.616Z",
+    "updatedAt": "2026-12-18T02:34:26.146Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-21",
-    "path": "/dog-training-gympie",
+    "path": "/qld/dog-training-gympie",
     "type": "location",
     "title": "Dog Training Gympie | Stay & Train for Southside Dogs",
     "seoTitle": "Dog Training Gympie | Stay & Train for Southside Dogs",
@@ -333,12 +333,12 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:32:23.616Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:32:23.616Z",
+    "updatedAt": "2026-12-18T02:34:26.146Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-22",
-    "path": "/dog-training-hervey-bay",
+    "path": "/qld/dog-training-hervey-bay",
     "type": "location",
     "title": "Dog Training Hervey Bay | Farm Stay & Train, The Mutts Nuts",
     "seoTitle": "Dog Training Hervey Bay | Farm Stay & Train, The Mutts Nuts",
@@ -349,12 +349,12 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:32:23.616Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:32:23.616Z",
+    "updatedAt": "2026-12-18T02:34:26.146Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-23",
-    "path": "/dog-training-noosa",
+    "path": "/qld/dog-training-noosa",
     "type": "location",
     "title": "Dog Training Noosa | Residential Stay & Train, The Mutts Nuts",
     "seoTitle": "Dog Training Noosa | Residential Stay & Train, The Mutts Nuts",
@@ -365,12 +365,12 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:32:23.616Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:32:23.616Z",
+    "updatedAt": "2026-12-18T02:34:26.146Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-24",
-    "path": "/dog-training-sunshine-coast",
+    "path": "/qld/dog-training-sunshine-coast",
     "type": "location",
     "title": "Dog Training Sunshine Coast | Residential Stay & Train",
     "seoTitle": "Dog Training Sunshine Coast | Residential Stay & Train",
@@ -381,7 +381,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T02:32:23.616Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:32:23.616Z",
+    "updatedAt": "2026-12-18T02:34:26.146Z",
     "updatedBy": "derek"
   },
   {
