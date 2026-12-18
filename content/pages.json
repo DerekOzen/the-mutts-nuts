@@ -993,7 +993,7 @@
   },
   {
     "id": "pg-85",
-    "path": "/contact-us-2",
+    "path": "/contact-us",
     "type": "page",
     "title": "Contact The Mutts Nuts | Call or Message Julz",
     "seoTitle": "Contact The Mutts Nuts | Call or Message Julz",
@@ -1001,10 +1001,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:15:19.741Z",
+    "updatedAt": "2026-12-18T00:25:58.488Z",
     "updatedBy": "derek"
   },
   {
