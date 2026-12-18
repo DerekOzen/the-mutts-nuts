@@ -1271,7 +1271,7 @@
   },
   {
     "id": "pg-101",
-    "path": "/rates-2",
+    "path": "/rates",
     "type": "page",
     "title": "Dog Boarding Prices and Stay & Train Rates | The Mutts Nuts",
     "seoTitle": "Dog Boarding Prices and Stay & Train Rates | The Mutts Nuts",
@@ -1279,10 +1279,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:15:19.741Z",
+    "updatedAt": "2026-12-18T00:57:51.788Z",
     "updatedBy": "derek"
   },
   {
