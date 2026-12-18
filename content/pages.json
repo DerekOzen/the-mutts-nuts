@@ -860,5 +860,21 @@
     "category": "Blog",
     "featuredImage": "/uploads/julz-powell-portrait.webp",
     "featuredImageAlt": "Julz at the farm gate in Degilbo"
+  },
+  {
+    "id": "pg-77",
+    "path": "/header",
+    "type": "page",
+    "title": "Header",
+    "seoTitle": "Dog Farm Stay in Degilbo QLD | The Mutts Nuts",
+    "seoDescription": "A dog farm stay on 160 acres at Degilbo QLD. Homestay boarding, Residential Stay & Train and calm care for anxious dogs, with pick-up across the region.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "updatedAt": "2026-12-18T00:14:34.926Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-12-18T00:14:34.926Z",
+    "createdBy": "derek"
   }
 ]
