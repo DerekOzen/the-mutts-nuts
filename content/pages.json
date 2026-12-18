@@ -1389,7 +1389,7 @@
   },
   {
     "id": "pg-108",
-    "path": "/what-is-crate-training-for-dogs-2",
+    "path": "/what-is-crate-training-for-dogs",
     "type": "page",
     "title": "What Is Crate Training for Dogs? An Honest Look",
     "seoTitle": "What Is Crate Training for Dogs? An Honest Look",
@@ -1397,10 +1397,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:15:26.264Z",
+    "updatedAt": "2026-12-18T00:59:21.798Z",
     "updatedBy": "derek"
   },
   {
