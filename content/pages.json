@@ -154,10 +154,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T02:30:53.694Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:33:58.361Z",
+    "updatedAt": "2026-12-18T02:34:41.904Z",
     "updatedBy": "derek"
   },
   {
@@ -170,10 +170,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T02:30:53.694Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:33:58.361Z",
+    "updatedAt": "2026-12-18T02:34:41.904Z",
     "updatedBy": "derek"
   },
   {
@@ -186,10 +186,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T02:30:53.694Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:33:58.361Z",
+    "updatedAt": "2026-12-18T02:34:41.904Z",
     "updatedBy": "derek"
   },
   {
@@ -202,10 +202,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T02:30:53.694Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:33:58.361Z",
+    "updatedAt": "2026-12-18T02:34:41.904Z",
     "updatedBy": "derek"
   },
   {
@@ -218,10 +218,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T02:31:39.081Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:31:39.081Z",
+    "updatedAt": "2026-12-18T02:34:41.904Z",
     "updatedBy": "derek"
   },
   {
@@ -234,10 +234,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T02:31:39.081Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T02:31:39.081Z",
+    "updatedAt": "2026-12-18T02:34:41.904Z",
     "updatedBy": "derek"
   },
   {
