@@ -239,5 +239,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-18T02:31:39.081Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-16",
+    "path": "/areas-we-serve",
+    "type": "location",
+    "title": "Areas We Serve | Pick-up Towns and Costs | The Mutts Nuts",
+    "seoTitle": "Areas We Serve | Pick-up Towns and Costs | The Mutts Nuts",
+    "seoDescription": "The towns The Mutts Nuts collects from, which service each one gets and what pick-up costs: Bundaberg, Hervey Bay, Gympie, the North Burnett and more.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-18T02:32:02.201Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-18T02:32:02.201Z",
+    "updatedBy": "derek"
   }
 ]
