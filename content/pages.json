@@ -1218,7 +1218,7 @@
   },
   {
     "id": "pg-99",
-    "path": "/privacy-policy-2",
+    "path": "/privacy-policy",
     "type": "page",
     "title": "Privacy Policy | The Mutts Nuts",
     "seoTitle": "Privacy Policy | The Mutts Nuts",
@@ -1226,10 +1226,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T00:15:19.741Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:15:19.741Z",
+    "updatedAt": "2026-12-18T00:49:39.668Z",
     "updatedBy": "derek"
   },
   {
