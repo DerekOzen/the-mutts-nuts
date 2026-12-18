@@ -1305,7 +1305,7 @@
   },
   {
     "id": "pg-103",
-    "path": "/signs-of-separation-anxiety-in-dogs-2",
+    "path": "/signs-of-separation-anxiety-in-dogs",
     "type": "page",
     "title": "Signs of Separation Anxiety in Dogs: Causes and Help",
     "seoTitle": "Signs of Separation Anxiety in Dogs: Causes and Help",
@@ -1313,10 +1313,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T00:15:26.264Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T00:15:26.264Z",
+    "updatedAt": "2026-12-18T00:58:21.860Z",
     "updatedBy": "derek"
   },
   {
